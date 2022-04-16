@@ -15,6 +15,6 @@ Welcome to the walterfan wiki!
 * [cmake tips](cmake-tips)
 
 # FAQ
-* [LinuxFAQ](linux-faq)
-* [MacFAQ](mac-faq)
-* [WebRTCFQA](webrtc-faq)
+* [Linux FAQ](linux-faq)
+* [Mac FAQ](mac-faq)
+* [WebRTC FAQ](webrtc-faq)
