@@ -17,3 +17,4 @@ Welcome to the walterfan wiki!
 # FAQ
 * [LinuxFAQ](linux-faq)
 * [MacFAQ](mac-faq)
+* [WebRTCFQA](webrtc-faq)
