@@ -8,3 +8,9 @@ diff -u original_file modified_file > file_change.patch
 ```
 diff -aNru origin_dirs modified_dirs > folder_change.patch
 ```
+* 应用补丁
+```
+path -Np1 file_change.patch
+```
+
+注: -N 忽略陈旧或已经应用过的补丁
