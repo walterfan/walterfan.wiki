@@ -12,6 +12,7 @@ Welcome to the walterfan wiki!
 # Tips
 * [docker tips](docker-tips)
 * [git tips](git-tips)
+* [bash tips](bash-tips)
 * [cmake tips](cmake-tips)
 
 # FAQ
