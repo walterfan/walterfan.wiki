@@ -13,3 +13,7 @@ Welcome to the walterfan wiki!
 * [docker tips](docker-tips)
 * [git tips](git-tips)
 * [cmake tips](cmake-tips)
+
+# FAQ
+* [LinuxFAQ](linux-faq)
+* [MacFAQ](mac-faq)
