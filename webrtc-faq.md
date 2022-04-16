@@ -1,0 +1,31 @@
+## What protocols we need to know for WebRTC tech?
+
+see [WebRTC 相关标准和协议一览](https://www.jianshu.com/p/63c90eae2487)
+
+## What's the purpose of webrtc.gni
+
+This is configuration file of GN, such as the following flag can control if enable bwe test logging
+
+```
+rtc_enable_bwe_test_logging = true
+```
+
+## What's the purpose of BUILD.gn
+
+This is the root build file for GN. GN will start processing by loading this file, and recursively load all dependencies until all dependencies are either resolved or known not to exist (which will cause the build to fail). 
+
+So if you add a new build file, there must be some path of dependencies from this file to your new one or GN won't know about it.
+
+# What's the purpose of build/config/compiler/BUILD.gn
+
+This is configuration of compiler flags, such as C/C++ flags
+
+```
+cflags_cc += [ "-std=${standard_prefix}++17" ]
+cflags += [ "-fdebug-compilation-dir=." ]
+#-Wno-psabi
+#"-Wno-unused-but-set-parameter",
+#"-Wno-unused-but-set-variable",
+#cflags += [ "-Wmax-tokens" ]
+#"-fuse-ctor-homing",
+```
