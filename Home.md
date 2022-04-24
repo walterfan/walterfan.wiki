@@ -19,6 +19,7 @@ Welcome to the walterfan wiki!
 * [git tips](git-tips)
 * [bash tips](bash-tips)
 * [cmake tips](cmake-tips)
+* [eclipse tips](eclipse-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
