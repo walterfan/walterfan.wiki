@@ -39,3 +39,9 @@
 ### system_timer
 
 ### high_resolution_timer
+
+# network utilities
+* address
+* endpoint
+* socket
+* acceptor
