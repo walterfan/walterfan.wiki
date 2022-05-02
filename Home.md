@@ -7,7 +7,7 @@ Welcome to the walterfan wiki!
 * [Pattern](Pattern)
 * [Platform](Platform)
 * [Protocol](Protocol)
-* [WebRTC](WebRTC)
+* [WebRTC](https://github.com/walterfan/webrtc_primer/wiki)
 
 # Tools and libraries
 
