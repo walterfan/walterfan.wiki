@@ -4,7 +4,7 @@ Welcome to the walterfan wiki!
 * [Algorithm](Algorithm)
 * [Architecture](Architecture)
 * Language: [beautiful cpp](https://github.com/walterfan/beautiful_cpp), [beautiful python](https://github.com/walterfan/beautiful_python)
-* [Pattern](Pattern)
+* [Pattern](https://github.com/walterfan/beautiful_pattern)
 * [Platform](Platform)
 * [Protocol](Protocol)
 * [WebRTC](https://github.com/walterfan/webrtc_primer/wiki)
