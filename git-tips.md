@@ -139,7 +139,8 @@ git checkout tags/<tag_name>
 
 *  添加子模块
 ```  
-git submodule add https://chromium.googlesource.com/v8/v8.git
+git submodule add https://chromium.googlesource.com/v8/v8.git third_path/v8
+
 ```
 *  初始化子模块
 ```
