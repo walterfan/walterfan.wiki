@@ -10,7 +10,7 @@ Welcome to the walterfan wiki!
 * [WebRTC](https://github.com/walterfan/webrtc_primer/wiki)
 
 # Tools and libraries
-
+* [sed](sed), [awk](awk)
 * [ffmpeg](ffmpeg)
 * [gstreamer](gstreamer)
 * [boost](boost), [boost asio](boost-asio)
