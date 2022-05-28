@@ -3,7 +3,7 @@ Welcome to the walterfan wiki!
 # Programming
 * [Algorithm](Algorithm)
 * [Architecture](Architecture)
-* Language: [beautiful cpp](https://github.com/walterfan/beautiful_cpp/wiki), [beautiful python](https://github.com/walterfan/beautiful_python/wiki)
+* Language: [beautiful cpp](https://github.com/walterfan/beautiful_cpp/wiki), [beautiful python](https://github.com/walterfan/beautiful_python/wiki), [Javascript](javascript)
 * [Pattern](https://github.com/walterfan/beautiful_pattern): [beautiful_pattern](https://github.com/walterfan/beautiful_pattern/wiki)
 * [Platform](Platform)
 * [Protocol](Protocol)
