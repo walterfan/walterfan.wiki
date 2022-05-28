@@ -156,6 +156,19 @@ git submodule update –remote
 git commit -a -m "update sub module" && git push origin master
 ```
 
+
+## subtree
+
+```
+git subtree add   --prefix=<prefix> <commit>
+git subtree add   --prefix=<prefix> <repository> <ref>
+git subtree pull  --prefix=<prefix> <repository> <ref>
+git subtree push  --prefix=<prefix> <repository> <ref>
+git subtree merge --prefix=<prefix> <commit>
+git subtree split --prefix=<prefix> [OPTIONS] [<commit>]
+
+```
+
 # 9. 回退及合并
 
 * rollback
