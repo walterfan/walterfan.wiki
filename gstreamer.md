@@ -39,6 +39,10 @@
     - [h264 encode/decode](#h264-encodedecode)
   - [python-opencv](#python-opencv)
 
+# Disclaimer
+
+It is from https://gist.github.com/liviaerxin/bb34725037fd04afa76ef9252c2ee875
+
 # Gstreamer Pipeline Samples
 
 [Stream H.264 video over rtp using gstreamer](https://stackoverflow.com/questions/17313985/stream-h-264-video-over-rtp-using-gstreamer)
