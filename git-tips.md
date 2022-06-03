@@ -135,7 +135,7 @@ git push origin --delete tag <tagname>
 git checkout tags/<tag_name>
 ```
 
-# 8. 子模块
+# 8. 子模块和子树
 
 *  添加子模块
 ```  
@@ -155,7 +155,15 @@ git submodule update –remote
 
 git commit -a -m "update sub module" && git push origin master
 ```
+* 删除子模块
 
+以子模块 third_party/rapidjson 为例
+
+```
+git submodule deinit -f -- third_party/rapidjson
+rm -rf .git/modules/third_party/rapidjson
+git rm -f third_party/rapidjson
+```
 
 ## subtree
 
