@@ -53,6 +53,12 @@ docker rmi <image_name>
 sudo docker ps -a | grep Exit | cut -d ' ' -f 1 | xargs sudo docker rm
 ```
 
+删除不在用的 docker images
+
+```
+docker system prune -a
+```
+
 ### 用 Dockerfile 构建image
 
 
