@@ -52,7 +52,7 @@ find . -name *.wav |sort -nr|head
 find  . -name "*.py" -print -exec fgrep hello {} \;
 ```
 
-## Scp without login
+## SSH or SCP without login
 
 use case:
 *  scp wave file from 10.224.57.120 to 10.224.57.220
