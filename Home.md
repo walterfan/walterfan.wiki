@@ -21,6 +21,7 @@ Welcome to the walterfan wiki!
 * [bash tips](bash-tips)
 * [cmake tips](cmake-tips)
 * [eclipse tips](eclipse-tips)
+* [gdb tips](gdb-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
