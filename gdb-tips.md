@@ -1,4 +1,4 @@
-[{TableOfContents }]
+
 
 # Example
 ## break
