@@ -22,7 +22,7 @@ Welcome to the walterfan wiki!
 * [cmake tips](cmake-tips)
 * [eclipse tips](eclipse-tips)
 * [gdb tips](gdb-tips)
-
+* [vim tips](vim-tips)
 # FAQ
 * [Linux FAQ](linux-faq)
 * [Mac FAQ](mac-faq)
