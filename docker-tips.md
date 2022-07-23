@@ -135,10 +135,8 @@ RUN apt-get -qq update && apt-get -qq upgrade && apt-get install -y \
     iproute2 \
     linux-tools-generic \
     linux-tools-common \
-    # rsyslog: used for sending syslog
     rsyslog \
     less \
-    # ssl bits in logger verifies certs:
     ca-certificates \
     dumb-init
 
