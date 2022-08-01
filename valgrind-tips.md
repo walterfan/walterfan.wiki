@@ -66,7 +66,7 @@ Callgrind收集程序运行时的一些数据，函数调用关系等信息，�
 1. killall memcheck
 这样我们的程序（./a.out）就被kill了
 
-##  2,检查代码覆盖和性能瓶颈：
+##  2. 检查代码覆盖和性能瓶颈：
 
 我们调用valgrind的工具执行程序：
  1. valgrind --tool=callgrind ./sec_infod
@@ -99,5 +99,5 @@ Callgrind收集程序运行时的一些数据，函数调用关系等信息，�
 #  Example
  *  check memory
 ```
-valgrind --log-file=./20141112-09-11-15-mem.log --leak-check=full --show-reachable=yes --trace-children=yes --undef-value-errors=no ./wbxivr
+valgrind --log-file=./20141112-09-11-15-mem.log --leak-check=full --show-reachable=yes --trace-children=yes --undef-value-errors=no ./testapp
 ```
