@@ -4,7 +4,11 @@ Valgrind是一个GPL的软件，用于Linux（For x86, amd64 and ppc32）程序�
 
 ```
 
- 1.  valgrind --trace-children=yes --leak-check=full --show-reachable=yes --log-file=valcheck.log ./test.sh xxx
+valgrind --trace-children=yes \
+--leak-check=full \
+--show-reachable=yes \
+--show-leak-kinds=all \
+--log-file=valcheck.log ./test.sh xxx
 
 ```
 
@@ -23,7 +27,7 @@ Valgrind工具包包含多个工具，如Memcheck,Cachegrind,Helgrind, Callgrind
 malloc/free/new/delete申请和释放内存的匹配(Mismatched use of malloc/new/new [] vs free/delete/delete [])
 src和dst的重叠(Overlapping src and dst pointers in memcpy() and related functions)
 
-Callgrind
+## Callgrind
 Callgrind收集程序运行时的一些数据，函数调用关系等信息，还可以有选择地进行cache 模拟。在运行结束时，它会把分析数据写入一个文件。callgrind_annotate可以把这个文件的内容转化成可读的形式。
 
 ##  Cachegrind
