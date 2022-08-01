@@ -23,6 +23,8 @@ Welcome to the walterfan wiki!
 * [eclipse tips](eclipse-tips)
 * [gdb tips](gdb-tips)
 * [vim tips](vim-tips)
+* [valgrind tips](valgrind-tips)
+
 # FAQ
 * [Linux FAQ](linux-faq)
 * [Mac FAQ](mac-faq)
