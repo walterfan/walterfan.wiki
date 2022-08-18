@@ -5,7 +5,7 @@ Welcome to the walterfan wiki!
 * [Architecture](Architecture)
 * Language: [beautiful cpp](https://github.com/walterfan/beautiful_cpp/wiki), [beautiful python](https://github.com/walterfan/beautiful_python/wiki), [Javascript](javascript)
 * [Pattern](https://github.com/walterfan/beautiful_pattern): [beautiful_pattern](https://github.com/walterfan/beautiful_pattern/wiki)
-* [Platform](Platform)
+* [Platform](Platform): [k8s](k8s), [uds](uds)
 * [Protocol](Protocol)
 * [WebRTC](https://github.com/walterfan/webrtc_primer/wiki)
 
