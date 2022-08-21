@@ -82,9 +82,13 @@ The built-in numberings for them are 0, 1, and 2
 *  rpm2cpio WBXds-1.0-1.i386.rpm | cpio -idmv
 
 ## How to add user to sudo list
-*  # visudo
-* * <username> ALL=(ALL) ALL
-
+```
+$usermod -aG sudo username
+```
+*  or use visudo
+```
+<username> ALL=(ALL) ALL
+```
 ## Enable root login over SSH
 
 *  As root, edit the sshd_config file in /etc/ssh/sshd_config:
