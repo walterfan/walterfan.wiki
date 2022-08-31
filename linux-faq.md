@@ -1,9 +1,10 @@
-# How to execute a command for multiple times
+# Tips
+## How to execute a command for multiple times
 
 ```
 seq 5 | xargs -n 1 echo "hello world"
 ```
-# How to monitor application calls
+## How to monitor application calls
 
 ```
 
