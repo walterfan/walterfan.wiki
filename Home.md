@@ -29,3 +29,4 @@ Welcome to the walterfan wiki!
 * [Linux FAQ](linux-faq)
 * [Mac FAQ](mac-faq)
 * [WebRTC FAQ](webrtc-faq)
+* [Docker FAQ](docker-faq)
