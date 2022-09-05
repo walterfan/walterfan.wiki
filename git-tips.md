@@ -83,7 +83,7 @@ git diff <branch1>..<branch2> --stat
 ```
 
 
-# 5. 查看历史
+# 5. 查看及修改历史
 
 *  显示最近5次的提交的概要历史记录
 
@@ -96,6 +96,14 @@ git diff <branch1>..<branch2> --stat
 ```
   git log -p -3
 ```
+
+* 合并最近几次 commits 到一个
+
+git rebase --interactive HEAD~2
+
+then select the last commit and replace 'pick' with 'squash'
+
+save this editing, then go to another editing, update the commit message and save again
 
 # 6. 比较区别
 
