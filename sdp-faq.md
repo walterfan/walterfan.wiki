@@ -3,5 +3,5 @@
 
 # Attributes
 
-b=TIAS:6000000 # Transport Independent Application Specific bandwidth (RTP) in bits/sec
-b=AS:6000  # Application Specific bandwidth (RTP/UDP/IP) in kbps
+* b=TIAS:6000000 # Transport Independent Application Specific bandwidth (RTP) in bits/sec
+* b=AS:6000  # Application Specific bandwidth (RTP/UDP/IP) in kbps
