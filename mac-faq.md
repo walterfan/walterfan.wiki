@@ -1,6 +1,21 @@
 
+## How to Disable Automatic Termination in Mac OS X
+Launch Terminal and enter the following defaults write command:
+```
+defaults write -g NSDisableAutomaticTermination -bool yes
+```
+Relaunch apps that use auto-termination for changes to take effect.
 
+* Re-Enable Automatic App Termination in Mac OS X
 
+You can always reenable the default behavior of OS X and turn auto termination back on:
+```
+defaults delete NSDisableAutomaticTermination
+```
+Or by reversing “yes” to “no” and running the original command again:
+```
+defaults write -g NSDisableAutomaticTermination -bool no
+```
 ## Check listent port
 *  lsof -iTCP -sTCP:LISTEN -P -n|grep 1099
 
