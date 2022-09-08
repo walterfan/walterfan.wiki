@@ -30,3 +30,4 @@ Welcome to the walterfan wiki!
 * [Mac FAQ](mac-faq)
 * [WebRTC FAQ](webrtc-faq)
 * [Docker FAQ](docker-faq)
+* [H264 FAQ](h264-faq)
