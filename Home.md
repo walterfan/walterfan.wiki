@@ -24,7 +24,7 @@ Welcome to the walterfan wiki!
 * [gdb tips](gdb-tips)
 * [vim tips](vim-tips)
 * [valgrind tips](valgrind-tips)
-
+* [nodejs tips]
 # FAQ
 * [Linux FAQ](linux-faq)
 * [Ubuntu FAQ](ubuntu-faq)
