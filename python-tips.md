@@ -6,9 +6,9 @@ pip install selenium
 ```
 
 * Download web drivers
-
-Chrome: | https://sites.google.com/chromium.org/driver/
+Web Driver | URL
 -- | --
+Chrome: | https://sites.google.com/chromium.org/driver/
 Edge: | https://developer.microsoft.com/en-us/microsoft-edge/tools/webdriver/
 Firefox: | https://github.com/mozilla/geckodriver/releases
 Safari: | https://webkit.org/blog/6900/webdriver-support-in-safari-10/
