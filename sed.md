@@ -29,3 +29,8 @@ $ echo The tiger cubs will meet on Tuesday after school | sed 's/tiger/wolf/'
  1.  The wolf cubs will meet on Tuesday after school
 ```
 
+# Examples
+* 删除文件中指定行数范围的内容
+```
+sed -i <file> -re '<start>,<end>d'
+```
