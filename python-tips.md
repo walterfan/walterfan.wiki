@@ -1,3 +1,7 @@
+# jupyter notebook
+```
+nohup ./bin/jupyter notebook --ip 10.224.122.78 --port 8888 &
+```
 # Selenium
 
 ```
