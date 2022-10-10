@@ -12,6 +12,13 @@ strace -c firefox
 
 ```
 
+## How to generate core dump file
+
+```
+ulimit -S -c 0
+sysctl -w kernel.core_pattern=/var/crash/core.%u.%e.%p
+```
+
 # General Questions
 
 ## How to find process with top memory or cpu 
