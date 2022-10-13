@@ -1,3 +1,6 @@
+# Tool
+* https://github.com/koalaman/shellcheck
+
 # Reference
 * https://missing-semester-cn.github.io/2020/shell-tools/
 
@@ -56,6 +59,27 @@ for file in "$@"; do
     fi
 done
 ```
+# 查找文件
+
+```
+# 查找所有名称为src的文件夹
+find . -name src -type d
+# 查找所有文件夹路径中包含test的python文件
+find . -path '*/test/*.py' -type f
+# 查找前一天修改的所有文件
+find . -mtime -1
+# 查找所有大小在500k至10M的tar.gz文件
+find . -size +500k -size -10M -name '*.tar.gz'
+```
+* 查找并执行操作
+
+```
+# 删除全部扩展名为.tmp 的文件
+find . -name '*.tmp' -exec rm {} \;
+# 查找全部的 PNG 文件并将其转换为 JPG
+find . -name '*.png' -exec convert {} {}.jpg \;
+```
+
 # use diff and patch
 
 * 为一个文件的修改生成补丁
