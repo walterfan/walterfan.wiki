@@ -82,12 +82,24 @@ find . -name '*.png' -exec convert {} {}.jpg \;
 
 # 查找内容
 
-grep 
+* grep 
 - -C ：获取查找结果的上下文（Context)
 - -v 将对结果进行反选（Invert）
 
 ```
 grep plot --include="*.py" -r .|grep -v import
+```
+* rg
+
+```
+# 查找所有使用了 requests 库的文件
+rg -t py 'import requests'
+# 查找所有没有写 shebang 的文件（包含隐藏文件）
+rg -u --files-without-match "^#!"
+# 查找所有的foo字符串，并打印其之后的5行
+rg foo -A 5
+# 打印匹配的统计信息（匹配的行和文件的数量）
+rg --stats PATTERN
 ```
 
 # use diff and patch
