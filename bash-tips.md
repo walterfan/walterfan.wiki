@@ -80,6 +80,16 @@ find . -name '*.tmp' -exec rm {} \;
 find . -name '*.png' -exec convert {} {}.jpg \;
 ```
 
+# 查找内容
+
+grep 
+- -C ：获取查找结果的上下文（Context)
+- -v 将对结果进行反选（Invert）
+
+```
+grep plot --include="*.py" -r .|grep -v import
+```
+
 # use diff and patch
 
 * 为一个文件的修改生成补丁
