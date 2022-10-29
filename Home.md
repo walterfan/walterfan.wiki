@@ -28,6 +28,7 @@ Welcome to the walterfan wiki!
 * [Bash tips](bash-tips)
 * [C++ tips](cpp-tips)
 * [Python tips](python-tips)
+* [JS tips](js-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
