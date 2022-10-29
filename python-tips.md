@@ -1,3 +1,9 @@
+# General
+## How to generate a requirements.txt file:
+```
+pip install pipreqs
+pipreqs .
+```
 # jupyter notebook
 ```
 nohup ./bin/jupyter notebook --ip 10.224.122.78 --port 8888 &
