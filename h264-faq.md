@@ -58,9 +58,11 @@ Primarily for low-cost applications, this profile is most typically used in vide
 
 ### Baseline Profile (BP, 66)
 
-Primarily for low-cost applications that require additional data loss robustness, this profile is used in some videoconferencing and mobile applications. 
+The baseline profile supports I and P slices, a basic 4×4 integer transform, and it uses CAVLC for entropy encoding. It is dedicated to real-time applications such as video conferencing, or platforms with low processing power. 
 
-This profile includes all features that are supported in the Constrained Baseline Profile, plus three additional features that can be used for loss robustness (or for other purposes such as low-delay multi-point video stream compositing). The importance of this profile has faded somewhat since the definition of the Constrained Baseline Profile in 2009. All Constrained Baseline Profile bitstreams are also considered to be Baseline Profile bitstreams, as these two profiles share the same profile identifier code value.
+
+It is characterized by low complexity, but the least encoding efficiency. It also supports three tools for improved transport efficiency: FMO(Flexible Macroblock Order),ASO(Arbitary Slice Ordering) and RS(Redundant Slices) which are not supported by the constrained baseline profile.
+
 
 #### Profile
 * CB: Constrained Baseline profile,
