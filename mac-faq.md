@@ -1,4 +1,11 @@
 
+## Xcode
+
+```
+xcode-select --print-path
+xcode-select --install
+```
+
 ## How to Disable Automatic Termination in Mac OS X
 Launch Terminal and enter the following defaults write command:
 ```
