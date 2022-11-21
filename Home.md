@@ -38,3 +38,4 @@ Welcome to the walterfan wiki!
 * [Docker FAQ](docker-faq)
 * [H264 FAQ](h264-faq)
 * [SDP FAQ](sdp-faq)
+* [K8S FAQ](k8s-faq)
