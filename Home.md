@@ -39,3 +39,4 @@ Welcome to the walterfan wiki!
 * [H264 FAQ](h264-faq)
 * [SDP FAQ](sdp-faq)
 * [K8S FAQ](k8s-faq)
+* [Wireshark FAQ](wireshark-faq)
