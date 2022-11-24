@@ -4,6 +4,10 @@
 ```
 xcode-select --print-path
 xcode-select --install
+xcode-select -p
+xcodebuild -runFirstLaunch
+
+sudo xcode-select -switch /Library/Developer/CommandLineTools
 ```
 
 ## How to Disable Automatic Termination in Mac OS X
