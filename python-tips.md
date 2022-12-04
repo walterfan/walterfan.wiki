@@ -1,4 +1,19 @@
 # General
+## Install anaconda by docker
+
+```
+docker pull continuumio/anaconda3
+docker run -i -t continuumio/anaconda3 /bin/bash
+
+# start jupyter notebook server
+docker run -i -t -p 8888:8888 continuumio/anaconda3 /bin/bash -c "\
+    conda install jupyter -y --quiet && \
+    mkdir -p /opt/notebooks && \
+    jupyter notebook \
+    --notebook-dir=/opt/notebooks --ip='*' --port=8888 \
+    --no-browser --allow-root"
+```
+
 ## How to generate a requirements.txt file:
 ```
 pip install pipreqs
