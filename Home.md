@@ -29,6 +29,7 @@ Welcome to the walterfan wiki!
 * [C++ tips](cpp-tips)
 * [Python tips](python-tips)
 * [JS tips](js-tips)
+* [UML tips](uml-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
