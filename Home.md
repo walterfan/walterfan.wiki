@@ -15,6 +15,7 @@ Welcome to the walterfan wiki!
 * [gstreamer](gstreamer)
 * [boost](boost), [boost asio](boost-asio)
 * [kitty](kitty)
+* [afl-fuzz](afl-fuzz)
 
 # Tips
 * [docker tips](docker-tips)
