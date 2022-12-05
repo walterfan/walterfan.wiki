@@ -14,7 +14,7 @@ Welcome to the walterfan wiki!
 * [ffmpeg](ffmpeg)
 * [gstreamer](gstreamer)
 * [boost](boost), [boost asio](boost-asio)
-* [kitty]
+* [kitty](kitty)
 
 # Tips
 * [docker tips](docker-tips)
