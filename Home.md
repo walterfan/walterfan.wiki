@@ -32,7 +32,7 @@ Welcome to the walterfan wiki!
 * [Python tips](python-tips)
 * [JS tips](js-tips)
 * [UML tips](uml-tips)
-
+* [Sphinx tips](sphinx-tips)
 # FAQ
 * [Linux FAQ](linux-faq)
 * [Ubuntu FAQ](ubuntu-faq)
