@@ -1,3 +1,11 @@
+## WebRTC CPU usage
+
+refer to 
+
+* https://webrtchacks.com/optimizing-webrtc-power-consumption-markus-handell/
+* https://www.agora.io/en/blog/large-webrtc-video-grids-managing-cpu-and-network-constraints/
+* https://www.techtarget.com/searchunifiedcommunications/feature/Large-group-WebRTC-meetings-require-managing-CPU-usage
+
 ## What protocols we need to know for WebRTC tech?
 
 see [WebRTC 相关标准和协议一览](https://www.jianshu.com/p/63c90eae2487)
