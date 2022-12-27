@@ -18,6 +18,7 @@ Welcome to the walterfan wiki!
 # Documentation
 ## RFC
 * [RFC8843](RFC8843)
+* [RFC8852](RFC8852)
 
 # Tools and libraries
 * [sed](sed), [awk](awk)
