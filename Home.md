@@ -17,6 +17,7 @@ Welcome to the walterfan wiki!
 
 # Documentation
 ## RFC
+* [RFC8829](RFC8829)
 * [RFC8843](RFC8843)
 * [RFC8852](RFC8852)
 
