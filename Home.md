@@ -17,9 +17,10 @@ Welcome to the walterfan wiki!
 
 # Documentation
 ## RFC
-* [RFC8829](RFC8829)
-* [RFC8843](RFC8843)
-* [RFC8852](RFC8852)
+* [RFC6716](RFC6716): Definition of the Opus Audio Codec
+* [RFC8829](RFC8829): JavaScript Session Establishment Protocol (JSEP)
+* [RFC8843](RFC8843): Negotiating Media Multiplexing Using the Session Description Protocol (SDP)
+* [RFC8852](RFC8852): RTP Stream Identifier Source Description (SDES)
 
 # Tools and libraries
 * [sed](sed), [awk](awk)
