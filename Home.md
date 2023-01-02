@@ -14,6 +14,8 @@ Welcome to the walterfan wiki!
 * [DDD](DDD)
 * [MDD](MDD)
 * [BDD](BDD)
+* [PSP](PSP)
+* [TSP](TSP)
 
 # Documentation
 ## RFC
