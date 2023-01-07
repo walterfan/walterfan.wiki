@@ -50,6 +50,7 @@ Welcome to the walterfan wiki!
 * [Sphinx tips](sphinx-tips)
 * [Flask Tips](flask-tips)
 * [MySQL Tips](mysql-tips)
+* [Selenium Tips](selenium-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
