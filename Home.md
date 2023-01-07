@@ -48,6 +48,9 @@ Welcome to the walterfan wiki!
 * [JS tips](js-tips)
 * [UML tips](uml-tips)
 * [Sphinx tips](sphinx-tips)
+* [Flask Tips](flask-tips)
+* [MySQL Tips](mysql-tips)
+
 # FAQ
 * [Linux FAQ](linux-faq)
 * [Ubuntu FAQ](ubuntu-faq)
