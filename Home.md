@@ -26,11 +26,15 @@ Welcome to the walterfan wiki!
 
 # Tools and libraries
 * [sed](sed), [awk](awk)
-* [ffmpeg](ffmpeg)
-* [gstreamer](gstreamer)
 * [boost](boost), [boost asio](boost-asio)
 * [kitty](kitty)
 * [afl-fuzz](afl-fuzz)
+
+# Open source project
+* [ffmpeg](ffmpeg)
+* [gstreamer](gstreamer)
+* [janus](janus)
+* [mediasoup](mediasoup)
 
 # Tips
 * [docker tips](docker-tips)
