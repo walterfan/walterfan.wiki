@@ -1,4 +1,27 @@
-# How to download and install web driver automatically
+# Primer
+## How to run selenium in docker
+* start docker image
+```
+docker run -d -p 4444:4444 -v /dev/shm:/dev/shm selenium/standalone-chrome
+```
+
+* run test script
+
+```
+from selenium import webdriver
+
+options = webdriver.ChromeOptions()
+options.add_argument('--ignore-ssl-errors=yes')
+options.add_argument('--ignore-certificate-errors')
+
+driver = webdriver.Remote(
+command_executor='http://localhost:4444/wd/hub',
+options=options
+)
+driver.get("https://www.fanyanin.com/")
+driver.find_element_by_link_text("tao").click()
+```
+## How to download and install web driver automatically
 The answer is `chromedriver_autoinstaller`, refer to this example - search something by baidu
 
 ```
