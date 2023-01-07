@@ -20,7 +20,11 @@ options=options
 )
 driver.get("https://www.fanyanin.com/")
 driver.find_element_by_link_text("tao").click()
+driver.close()
+driver.quit()
+print("done")
 ```
+
 ## How to download and install web driver automatically
 The answer is `chromedriver_autoinstaller`, refer to this example - search something by baidu
 
