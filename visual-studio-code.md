@@ -1,5 +1,6 @@
 
 # Snippets
+```
 {
     "alpha": {
         "prefix": ["weak_fr"],
@@ -10,4 +11,4 @@
         "scope": "c++"
     }
 }
-
+```
