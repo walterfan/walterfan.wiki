@@ -28,6 +28,7 @@
 * Guides of indent
 
 # Reference
+* marketplace: https://marketplace.visualstudio.com/VSCode
 * https://juejin.cn/post/6844903591019282446
 * https://juejin.cn/post/6844903505006854152
 * https://juejin.cn/post/6844903510685794318
