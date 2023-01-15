@@ -12,3 +12,22 @@
     }
 }
 ```
+# Good plugins
+
+* [Color Highlight]
+* [Bracket Pair Colorizer]
+* [Project Manager]
+* Document This: add code document
+* Embrace: 括号，引号神器
+* Code Spell Checker
+* Code Runner
+* Code Outline
+* Settings Sync
+* Git Lens
+* TODO Highlight
+* Guides of indent
+
+# Reference
+* https://juejin.cn/post/6844903591019282446
+
+
