@@ -36,7 +36,7 @@ Welcome to the walterfan wiki!
 * [gstreamer](gstreamer)
 * [janus](janus)
 * [mediasoup](mediasoup)
-
+* [ns3]
 # Tips
 * [docker tips](docker-tips)
 * [git tips](git-tips)
