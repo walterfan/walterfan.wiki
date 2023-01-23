@@ -1,5 +1,10 @@
 # Overview
 
+It is Discrete event network simulator
+
+* Model of the evolution of a networked system through discrete events in time
+* Used for experimentation and education
+
 ![Image](https://user-images.githubusercontent.com/260126/213955728-060742d7-b3aa-4dbb-98fc-8b72fe346935.png)
 
 1. openssl
