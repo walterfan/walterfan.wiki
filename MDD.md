@@ -1,0 +1,12 @@
+# 度量驱动开发
+
+# 度量驱动诊断
+
+## Log
+易于解析, 包含时间, 唯一性标识, 代码文件及行号, 严重级别
+
+## Metrics
+
+## Event 
+
+the key event take place on timeline
