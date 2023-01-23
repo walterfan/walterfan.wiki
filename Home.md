@@ -7,7 +7,7 @@ Welcome to the walterfan wiki!
 * [Pattern](https://github.com/walterfan/beautiful_pattern): [beautiful_pattern](https://github.com/walterfan/beautiful_pattern/wiki)
 * [Platform](Platform): [k8s](k8s), [uds](uds)
 * [Protocol](Protocol)
-* [WebRTC](https://github.com/walterfan/webrtc_primer/wiki)
+* [WebRTC](https://github.com/walterfan/webrtc_primer/wiki): [Congestion Control](https://github.com/walterfan/webrtc_primer/wiki/Congestion_Control)
 * [Visual Studio Code](visual-studio-code)
 
 # Method
