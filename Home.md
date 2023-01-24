@@ -25,11 +25,15 @@ Welcome to the walterfan wiki!
 * [RFC8843](RFC8843): Negotiating Media Multiplexing Using the Session Description Protocol (SDP)
 * [RFC8852](RFC8852): RTP Stream Identifier Source Description (SDES)
 
-# Tools and libraries
-* [sed](sed), [awk](awk)
+# Libraries
+
 * [boost](boost), [boost asio](boost-asio)
 * [kitty](kitty)
 * [afl-fuzz](afl-fuzz)
+* [GLib](GLib)
+
+# Tools 
+* [sed](sed), [awk](awk)
 
 # Open source project
 * [ffmpeg](ffmpeg)
