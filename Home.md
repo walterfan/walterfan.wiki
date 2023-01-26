@@ -4,10 +4,10 @@ Welcome to the walterfan wiki!
 * [Algorithm](Algorithm)
 * [Architecture](Architecture)
 * Language: 
- - [C++](https://github.com/walterfan/beautiful_cpp/wiki)
- - [Python](https://github.com/walterfan/beautiful_python/wiki), 
- - [Java](java)
- - [Javascript](javascript)
+  - [C++](https://github.com/walterfan/beautiful_cpp/wiki)
+  - [Python](https://github.com/walterfan/beautiful_python/wiki)
+  - [Java](java)
+  - [Javascript](javascript)
 * [Pattern](https://github.com/walterfan/beautiful_pattern): [beautiful_pattern](https://github.com/walterfan/beautiful_pattern/wiki)
 * [Platform](Platform): [k8s](k8s), [uds](uds)
 * [Protocol](Protocol)
