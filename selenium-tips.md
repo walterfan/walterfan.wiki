@@ -1,5 +1,22 @@
 # Primer
 ## How to run selenium server
+
+1. download web driver and put them into the folder in PATH environment variables
+<html>
+<body>
+<!--StartFragment-->
+
+Chrome: | https://chromedriver.chromium.org/downloads
+-- | --
+Edge: | https://developer.microsoft.com/en-us/microsoft-edge/tools/webdriver/
+Firefox: | https://github.com/mozilla/geckodriver/releases
+Safari: | https://webkit.org/blog/6900/webdriver-support-in-safari-10/
+
+<!--EndFragment-->
+</body>
+</html>
+
+2. download selenium grid server , and start it in standalone mode
 ```
 wget https://github.com/SeleniumHQ/selenium/releases/download/selenium-4.8.0/selenium-server-4.8.0.jar
 java -jar selenium-server-4.8.0.jar standalone
