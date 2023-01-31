@@ -1,4 +1,9 @@
 # Primer
+## How to run selenium server
+```
+wget https://github.com/SeleniumHQ/selenium/releases/download/selenium-4.8.0/selenium-server-4.8.0.jar
+java -jar selenium-server-4.8.0.jar standalone
+```
 ## How to run selenium in docker
 * start docker image
 ```
@@ -78,3 +83,6 @@ for search_item in search_results:
 driver.close()
 
 ```
+
+# Reference
+* https://pypi.org/project/selenium/
