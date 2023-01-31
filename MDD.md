@@ -1,4 +1,5 @@
 # 度量驱动开发
+参见 [MDD](https://github.com/walterfan/mdd/wiki)
 
 # 度量驱动诊断
 
