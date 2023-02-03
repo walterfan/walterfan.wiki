@@ -133,7 +133,8 @@ services:
       - SE_EVENT_BUS_HOST=selenium-hub
       - SE_EVENT_BUS_PUBLISH_PORT=4442
       - SE_EVENT_BUS_SUBSCRIBE_PORT=4443
-
+    volumes:
+      - ${PWD}/video:/home/seluser/video
   edge:
     image: selenium/node-edge:4.8.0-20230123
     shm_size: 2gb
@@ -143,7 +144,8 @@ services:
       - SE_EVENT_BUS_HOST=selenium-hub
       - SE_EVENT_BUS_PUBLISH_PORT=4442
       - SE_EVENT_BUS_SUBSCRIBE_PORT=4443
-
+    volumes:
+      - ${PWD}/video:/home/seluser/video
   firefox:
     image: selenium/node-firefox:4.8.0-20230123
     shm_size: 2gb
@@ -153,7 +155,8 @@ services:
       - SE_EVENT_BUS_HOST=selenium-hub
       - SE_EVENT_BUS_PUBLISH_PORT=4442
       - SE_EVENT_BUS_SUBSCRIBE_PORT=4443
-
+    volumes:
+      - ${PWD}/video:/home/seluser/video
   selenium-hub:
     image: selenium/hub:4.8.0-20230123
     container_name: selenium-hub
