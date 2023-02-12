@@ -223,3 +223,12 @@ adduser walter
 usermod -aG sudo walter
 walter/pass1234
 ```
+
+## How to sudo without password
+
+sudo visudo
+
+Visudo is a tool used to edit the configuration file of sudo itself. The command will prompt your for your password. Enter it one last time. The configuration file will open in a text editor, most likely [nano](https://www.nano-editor.org/). Scroll down to the end of the document and add the following line:
+```
+username ALL=(ALL) NOPASSWD: ALL
+```
