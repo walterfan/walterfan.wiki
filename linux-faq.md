@@ -1,4 +1,10 @@
 # Tips
+## How to list folder/files sorted by their size
+
+```
+du -sh -- *  | sort -rh  # Files and directories, or
+du -sh -- */ | sort -rh  # Directories only
+```
 ## How to execute a command for multiple times
 
 ```
