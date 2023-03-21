@@ -111,6 +111,7 @@ save this editing, then go to another editing, update the commit message and sav
 2) 比较暂存区和仓库区 git diff --cached
 3) 比较工作区和仓库区 git diff HEAD
 4) 比较两个分支 git diff branch_1..branch_2
+5) 与 stash 的内容比较: git stash show -p stash@{1},  stash@{1} 可以省略, 默认是第一个
 
 # 7. 管理标签
 
