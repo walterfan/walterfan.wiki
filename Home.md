@@ -25,9 +25,9 @@ Welcome to the walterfan wiki!
 
 # Documentation
 ## Tutorial
-* [machine-learning-primer]
-* [boost-asio-primer]
-* [h264-primer]
+* [machine-learning-primer](machine-learning-primer)
+* [boost-asio-primer](boost-asio-primer)
+* [h264-primer](h264-primer)
 
 ## RFC
 * [RFC6716](RFC6716): Definition of the Opus Audio Codec
