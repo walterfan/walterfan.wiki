@@ -238,3 +238,12 @@ Visudo is a tool used to edit the configuration file of sudo itself. The command
 ```
 username ALL=(ALL) NOPASSWD: ALL
 ```
+
+# How to update/sync time
+
+```
+sudo ntpdate time.nist.gov
+# or
+sudo date -s "$(wget -qSO- --max-redirect=0 google.com 2>&1 | grep Date: | cut -d' ' -f5-8)Z"
+
+```
