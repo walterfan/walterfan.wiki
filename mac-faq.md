@@ -54,3 +54,20 @@ dyld: Library not loaded: libboost_system.dylib
 
 *  You can use the otool command with the -L option for the executable, which will display where the executable is expecting those libraries to be.
 *  If the path to those need changing, use the install_name_tool command, which allows you to set the path to the libraries.
+
+# How to remove float icon that stuck on screen
+
+Turns out, I just had to reset the 'dock' process. I opened Terminal and typed
+```
+killall Dock
+```
+
+and pressed enter. The screen flashed for a second, and everything came back with my stuck icon gone.
+
+If that fails, the issue may be with Finder (this is the case with the similar issue of [Stacks](https://support.apple.com/en-us/HT209101) categories "burned in" to your desktop background). Running
+
+```
+killall Finder
+```
+
+will address that.
