@@ -52,7 +52,7 @@ Welcome to the walterfan wiki!
 # Cheatsheet
 * [sed](sed)
 * [awk](awk)
-* [pytest](pytest)
+* [pytest-cheatsheet](pytest-cheatsheet)
 
 # Tips
 * [docker tips](docker-tips)
