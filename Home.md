@@ -12,7 +12,7 @@ Welcome to the walterfan wiki!
 * [Platform](Platform): [k8s](k8s), [uds](uds)
 * [Protocol](Protocol)
 * [WebRTC](https://github.com/walterfan/webrtc_primer/wiki): [Congestion Control](https://github.com/walterfan/webrtc_primer/wiki/Congestion_Control)
-* [Visual Studio Code](visual-studio-code)
+
 
 # Method
 * [TDD](TDD)
@@ -55,6 +55,7 @@ Welcome to the walterfan wiki!
 * [pytest-cheatsheet](pytest-cheatsheet)
 * [webrtc-security-cheatsheet](webrtc-security-cheatsheet)
 * [h264-cheatsheet](h264-cheatsheet)
+* [Visual Studio Code Cheatsheet](visual-studio-code)
 
 # Tips
 * [docker tips](docker-tips)
