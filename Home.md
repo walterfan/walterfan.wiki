@@ -42,15 +42,17 @@ Welcome to the walterfan wiki!
 * [afl-fuzz](afl-fuzz)
 * [GLib](GLib)
 
-# Tools 
-* [sed](sed), [awk](awk)
-
 # Open source project
 * [ffmpeg](ffmpeg)
 * [gstreamer](gstreamer)
 * [janus](janus)
 * [mediasoup](mediasoup)
 * [ns3](ns3)
+
+# Cheatsheet
+* [sed](sed)
+* [awk](awk)
+* [pytest](pytest)
 
 # Tips
 * [docker tips](docker-tips)
