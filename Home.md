@@ -53,6 +53,8 @@ Welcome to the walterfan wiki!
 * [sed](sed)
 * [awk](awk)
 * [pytest-cheatsheet](pytest-cheatsheet)
+* [webrtc-security-cheatsheet](webrtc-security-cheatsheet)
+* [h264-cheatsheet](h264-cheatsheet)
 
 # Tips
 * [docker tips](docker-tips)
