@@ -52,6 +52,7 @@ Welcome to the walterfan wiki!
 # Cheatsheet
 * [sed](sed)
 * [awk](awk)
+* [tshark-cheatsheet](tshark-cheatsheet)
 * [pytest-cheatsheet](pytest-cheatsheet)
 * [webrtc-security-cheatsheet](webrtc-security-cheatsheet)
 * [h264-cheatsheet](h264-cheatsheet)
