@@ -8,6 +8,8 @@ Welcome to the walterfan wiki!
   - [Python](https://github.com/walterfan/beautiful_python/wiki)
   - [Java](java)
   - [Javascript](javascript): [react](react), [vue](vue)
+  - [go](go)
+  - [rust](rust)
 * [Pattern](https://github.com/walterfan/beautiful_pattern): [beautiful_pattern](https://github.com/walterfan/beautiful_pattern/wiki)
 * [Platform](Platform): [k8s](k8s), [uds](uds)
 * [Protocol](Protocol)
