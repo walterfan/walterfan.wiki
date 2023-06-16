@@ -9,3 +9,10 @@ It lets you compose complex UIs from small and isolated pieces of code called �
 * 组件化
 * 虚拟 DOM
 * 单向数据流
+
+# Quick Start
+
+```
+npx create-react-app cheat-sheet-master
+cd cheat-sheet-master
+```
