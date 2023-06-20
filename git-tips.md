@@ -105,6 +105,12 @@ then select the last commit and replace 'pick' with 'squash'
 
 save this editing, then go to another editing, update the commit message and save again
 
+* 从提交记录中删除 large file
+
+```
+git filter-branch --tree-filter 'rm -f large_file' HEAD
+```
+
 # 6. 比较区别
 
 1) 比较工作区和暂存区 git diff
