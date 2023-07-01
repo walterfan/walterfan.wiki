@@ -1,3 +1,12 @@
+## How to resolve wifi connection with excalmatory
+
+```
+cd /Library/Preferences/SystemConfiguration
+sudo mv com.apple.airport.preferences.plist /tmp
+sudo mv NetworkInterfaces.plist /tmp
+sudo mv com.apple.wifi.message-tracer.plist /tmp
+sudo mv preferences.plist /tmp
+```
 
 ## Xcode
 
