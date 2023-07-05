@@ -52,12 +52,14 @@ docker rmi <image_name>
 * 删除所有的退出的容器
 
 ```
+docker container prune -f
 sudo docker ps -a | grep Exit | cut -d ' ' -f 1 | xargs sudo docker rm
 ```
 
 * 删除不在用的 docker images
 
 ```
+docker image prune -a
 docker system prune -a
 ```
 
