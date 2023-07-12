@@ -1,4 +1,11 @@
+## Got error when exeucte "xcrun --show-sdk-path"
 
+It happens to me every time Xcode has new version. clang and bunch of other apps can't find old name SDK.
+then i do something stupid:
+```
+cd /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/
+sudo ln -s MacOSX.sdk <<PUT HERE ANY SDK NAME WANTS and MISSES>>
+```
 ## xcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance
 
 This problem happens when xcode-select developer directory was pointing to /Library/Developer/CommandLineTools when a full regular Xcode was required (happens when CommandLineTools are installed after Xcode)
