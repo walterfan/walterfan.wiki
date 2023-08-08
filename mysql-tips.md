@@ -1,5 +1,6 @@
 # Tips
 ## change root password
+
 ```
 use mysql;
 update user set password=password('P@ss1234') where user='root';
@@ -21,7 +22,6 @@ flush privileges;
 ```
 
 """
-  
   pip install mysql-connector
   
 """
@@ -91,4 +91,5 @@ def main(arguments):
 
 if __name__ == '__main__':
     sys.exit(main(sys.argv[1:]))
+
 ```
