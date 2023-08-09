@@ -52,6 +52,7 @@ Welcome to the walterfan wiki!
 * [janus](janus)
 * [mediasoup](mediasoup)
 * [ns3](ns3)
+* [srs](srs)
 
 # Cheatsheet
 * [sed](sed)
