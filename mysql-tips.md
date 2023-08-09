@@ -19,7 +19,7 @@ the port is not listen by mysqld because the config option of my.cnf
 #skip-networking
 skip-networking
 ```
-
+refer to https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html#sysvar_skip_networking
 ## change root password
 
 ```
