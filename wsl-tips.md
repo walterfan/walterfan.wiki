@@ -5,7 +5,7 @@
 mkdir wsl
 cd wsl
 mkdir Ubuntu-20.04
-wsl --export Ubuntu .\Ubuntu-20.04\ext4.vhdx --vhd
+wsl --export Ubuntu-20.04 .\Ubuntu-20.04\ext4.vhdx --vhd
 wsl --unregister Ubuntu-20.04
 wsl --import-in-place Ubuntu-20.04 .\Ubuntu-20.04\ext4.vhdx
 
