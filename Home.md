@@ -82,6 +82,7 @@ Welcome to the walterfan wiki!
 * [Flask Tips](flask-tips)
 * [MySQL Tips](mysql-tips)
 * [Selenium Tips](selenium-tips)
+* [wsl tips](wsl-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
