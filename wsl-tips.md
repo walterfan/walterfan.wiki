@@ -3,6 +3,8 @@
 
 ```
 mkdir wsl
+icacls D:\wsl /grant "walter:(OI)(CI)(F)"
+
 cd wsl
 mkdir Ubuntu-20.04
 wsl --export Ubuntu-20.04 .\Ubuntu-20.04\ext4.vhdx --vhd
