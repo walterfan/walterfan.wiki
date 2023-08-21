@@ -222,3 +222,12 @@ git stash pop
 git rebase --continue
 
 ```
+
+## A DETACHED HEAD ON A GIT REPOSITORY
+
+* Create a branch called “temp” by typing: git branch temp
+* Switch over to your new branch by checking it out: git checkout temp
+* Point the master pointer to the temp branch pointer (the-f means force): git branch -f master temp
+* Switch back to the master branch: git checkout master
+* Now we delete our temp branch: git branch -d temp
+* Push our new changes to the remote repository: git push origin master
