@@ -63,6 +63,13 @@ docker image prune -a
 docker system prune -a
 ```
 
+
+# Docker command example
+
+```
+docker run -d -p 8080:8080 plantuml/plantuml-server:tomcat
+```
+
 # 用 Dockerfile 构建image
 
 ## example 1
