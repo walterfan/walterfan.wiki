@@ -45,6 +45,7 @@ Welcome to the walterfan wiki!
 * [kitty](kitty)
 * [afl-fuzz](afl-fuzz)
 * [GLib](GLib)
+* [zmq](zmq)
 
 # Open source project
 * [ffmpeg](ffmpeg)
