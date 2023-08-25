@@ -14,8 +14,9 @@ make
 # quick start
 
 ## Hellow example
-* hello client
+* Hello World server
 ```
+//  Hello World server
 #include <zmq.h>
 #include <string.h>
 #include <stdio.h>
@@ -41,7 +42,7 @@ int main (void)
 }
 ```
 
-* hello server
+* Hello World client
 
 ```
 
