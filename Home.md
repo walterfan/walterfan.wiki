@@ -88,6 +88,7 @@ Welcome to the walterfan wiki!
 # FAQ
 * [Linux FAQ](linux-faq)
 * [Ubuntu FAQ](ubuntu-faq)
+* [Windows FAQ](windows-faq)
 * [Mac FAQ](mac-faq)
 * [WebRTC FAQ](webrtc-faq)
 * [Docker FAQ](docker-faq)
