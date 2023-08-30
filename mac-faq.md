@@ -1,3 +1,7 @@
+## How to set brew mirror?
+
+refer to https://mirrors.ustc.edu.cn/help/brew.git.html
+
 ## Got error when exeucte "xcrun --show-sdk-path"
 
 It happens to me every time Xcode has new version. clang and bunch of other apps can't find old name SDK.
