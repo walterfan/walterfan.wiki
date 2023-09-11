@@ -96,3 +96,4 @@ Welcome to the walterfan wiki!
 * [SDP FAQ](sdp-faq)
 * [K8S FAQ](k8s-faq)
 * [Wireshark FAQ](wireshark-faq)
+* [GStreamer FAQ](gstreamer-faq)
