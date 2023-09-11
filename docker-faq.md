@@ -1,3 +1,10 @@
+# General
+
+## How to add tag for an existed image
+
+```
+docker tag <image_id> walter/gstdev:1.0
+```
 # Permission
 
 ## Q. Got permission denied while trying to connect to the Docker daemon socket
