@@ -74,7 +74,6 @@ Welcome to the walterfan wiki!
 * [vim tips](vim-tips)
 * [valgrind tips](valgrind-tips)
 * [nodejs tips](nodejs-tips)
-* [Bash tips](bash-tips)
 * [C++ tips](cpp-tips)
 * [Python tips](python-tips)
 * [JS tips](js-tips)
