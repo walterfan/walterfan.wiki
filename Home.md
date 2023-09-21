@@ -83,6 +83,7 @@ Welcome to the walterfan wiki!
 * [MySQL Tips](mysql-tips)
 * [Selenium Tips](selenium-tips)
 * [wsl tips](wsl-tips)
+* [mqtt tips](mqtt-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
