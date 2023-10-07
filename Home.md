@@ -97,3 +97,4 @@ Welcome to the walterfan wiki!
 * [K8S FAQ](k8s-faq)
 * [Wireshark FAQ](wireshark-faq)
 * [GStreamer FAQ](gstreamer-faq)
+* [DeepStream FAQ](deepstream-faq)
