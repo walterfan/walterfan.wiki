@@ -170,6 +170,20 @@ git submodule update –remote
 
 git commit -a -m "update sub module" && git push origin master
 ```
+* 更改子模块的地址
+
+ - first, edit the .gitmodules file to update the URL and 
+ - then run git submodule sync --recursive to reflect that change to the superproject and your working
+
+```
+git submodule sync --recursive
+cd <submodule_dir> 
+
+git fetch
+git checkout origin/master
+git branch master -f
+git checkout master
+```
 * 删除子模块
 
 以子模块 third_party/rapidjson 为例
