@@ -84,6 +84,7 @@ Welcome to the walterfan wiki!
 * [Selenium Tips](selenium-tips)
 * [wsl tips](wsl-tips)
 * [mqtt tips](mqtt-tips)
+* [vcpkg tips](vcpkg-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
