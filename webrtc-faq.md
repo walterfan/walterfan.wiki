@@ -20,6 +20,13 @@ git config --global http.proxy '127.0.0.1:1087'
 git remote add origin https://chromium.googlesource.com/chromium/src.git 
 git pull origin main
 ```
+You may see error: RPC failed; curl 18 HTTP/2 stream 5 was not closed cleanly before end of the underlying stream
+fatal: expected 'packfile' on MacOS
+
+the solution is 
+```
+ git config --global http.version HTTP/1.1
+```
 ## WebRTC CPU usage
 
 refer to 
