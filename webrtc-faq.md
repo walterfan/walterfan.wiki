@@ -2,9 +2,22 @@
 
 ## Checkout depot tools through proxy
 ```
+mkdir depot_tools
+
 git init
-git remote add origin https://chromium.googlesource.com/chromium/tools/depot_tools.git
 git config --global http.proxy '127.0.0.1:1087'
+git remote add origin https://chromium.googlesource.com/chromium/tools/depot_tools.git
+
+git pull origin main
+```
+
+## ## Checkout webrtc source through proxy
+```
+mkdir -p webrtc-checkout/src
+cd webrtc-checkout/src
+git init
+git config --global http.proxy '127.0.0.1:1087'
+git remote add origin https://chromium.googlesource.com/chromium/src.git 
 git pull origin main
 ```
 ## WebRTC CPU usage
