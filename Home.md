@@ -45,7 +45,14 @@ Welcome to the walterfan wiki!
 * [kitty](kitty)
 * [afl-fuzz](afl-fuzz)
 * [GLib](GLib)
+* [gstreamer](gstreamer)
+
+# Protocols
+* [graphql](graphql)
 * [zmq](zmq)
+* [mqtt](mqtt)
+* [rtp](rtp)
+
 
 # Open source project
 * [ffmpeg](ffmpeg)
