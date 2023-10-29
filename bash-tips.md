@@ -1,3 +1,33 @@
+# clean files
+
+```
+#!/bin/bash
+
+folder_path="/path/to/your/folder"  # Replace with the actual folder path
+target_size=$((1024*1024*1024))  # 1GB in bytes
+
+if [ -d "$folder_path" ]; then
+    while [ $(du -sb "$folder_path" | cut -f1) -ge $target_size ]; do
+        oldest_files=$(find "$folder_path" -type f -exec stat --format="%Y %n" {} \; | sort -n | head -n 10 | awk '{print $2}')
+        if [ -z "$oldest_files" ]; then
+            echo "No more files to delete."
+            break
+        fi
+
+        for file in $oldest_files; do
+            rm "$file"
+            echo "Removed: $file"
+        done
+    done
+
+    echo "Cleaning complete."
+else
+    echo "Folder not found: $folder_path"
+fi
+
+```
+
+
 # Basic
 
 ## 流程控制
