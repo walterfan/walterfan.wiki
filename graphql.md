@@ -14,6 +14,11 @@ At its simplest, GraphQL is about asking for specific fields on objects. Let's s
 ## request
 ```
 
+
+# reference
+* https://spec.graphql.org/
+* https://github.com/graphql/graphql-js
+
 {
   hero {
     name
