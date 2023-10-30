@@ -130,7 +130,14 @@ esac
 ```
 上面代码完成的功能就是根据学生分数输出其等级。
 
+## 表达式
 
+### 算术表达式
+```
+$ ((foo = 5 + 5))
+$ echo $foo
+10
+```
 
 ## 循环语句
 >>bash中也是for循环和while循环，其块作用域(即`循环体`)采用do...done的形式。
@@ -268,3 +275,6 @@ path -Np1 file_change.patch
 ```
 
 注: -N 忽略陈旧或已经应用过的补丁
+
+# Reference
+* https://wangdoc.com/bash/arithmetic
