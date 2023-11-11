@@ -93,6 +93,7 @@ Welcome to the walterfan wiki!
 * [mqtt tips](mqtt-tips)
 * [vcpkg tips](vcpkg-tips)
 * [gitlab tips](gitlab-tips)
+* [nginx tips](nginx-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
