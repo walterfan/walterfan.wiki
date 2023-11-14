@@ -4,7 +4,7 @@
 $ lsmod
 # restart module v4l2loopback
 $ rmmod v4l2loopback
-$ modprobe v4l2loopback
+$ modprobe v4l2loopback video_nr=12 card_label="Virtual Camera"  exclusive_caps=1
 
 ```
 
