@@ -1,3 +1,13 @@
+# Module manage
+```
+# list module
+$ lsmod
+# restart module v4l2loopback
+$ rmmod v4l2loopback
+$ modprobe v4l2loopback
+
+```
+
 # Package manage
 ## How to update mirror
 
