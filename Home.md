@@ -94,6 +94,7 @@ Welcome to the walterfan wiki!
 * [vcpkg tips](vcpkg-tips)
 * [gitlab tips](gitlab-tips)
 * [nginx tips](nginx-tips)
+* [gstreamer tips](gstreamer-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
