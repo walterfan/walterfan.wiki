@@ -64,5 +64,5 @@ cd gstreamer-python
 pip install . -v --install-option "build_py" --install-option "--skip-gst-python"
 ```
 
-
-[How to install Gstreamer Python Bindings](http://lifestyletransfer.com/how-to-install-gstreamer-python-bindings/)
+## Reference
+* [How to install Gstreamer Python Bindings](http://lifestyletransfer.com/how-to-install-gstreamer-python-bindings/)
