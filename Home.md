@@ -45,7 +45,7 @@ Welcome to the walterfan wiki!
 * [kitty](kitty)
 * [afl-fuzz](afl-fuzz)
 * [GLib](GLib)
-* [gstreamer](gstreamer)
+* [gst-python](gst-python)
 
 # Protocols
 * [graphql](graphql)
