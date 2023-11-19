@@ -95,6 +95,7 @@ Welcome to the walterfan wiki!
 * [gitlab tips](gitlab-tips)
 * [nginx tips](nginx-tips)
 * [gstreamer tips](gstreamer-tips)
+* [curl tips](curl-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
