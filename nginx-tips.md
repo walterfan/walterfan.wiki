@@ -177,37 +177,16 @@ server {
 
 }
 
-
-
-# Virtual Host configuration for example.com
-#
-# You can move that to a different file under sites-available/ and symlink that
-# to sites-enabled/ to enable it.
-#
-#server {
-#	listen 80;
-#	listen [::]:80;
-#
-#	server_name example.com;
-#
-#	root /var/www/example.com;
-#	index index.html;
-#
-#	location / {
-#		try_files $uri $uri/ =404;
-#	}
-#}
-
 server {
-    if ($host = www.fanyamin.com) {
+    if ($host = www.example.com) {
         return 301 https://$host$request_uri;
     } # managed by Certbot
 
 
-	listen 80 default_server;
-	listen [::]:80 default_server;
+    listen 80 default_server;
+    listen [::]:80 default_server;
 
-	server_name fanyamin.com www.fanyamin.com;
+    server_name example.com www.example.com;
     return 404; # managed by Certbot
 
 
