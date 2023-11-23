@@ -20,6 +20,40 @@ sudo docker run -it --rm -d -p 80:80 --name web -v ~/vsftp:/usr/share/nginx/html
 </html>
 ```
 
+
+## nginx configuration example - static content
+
+```
+
+# Nginx configuration
+
+server {
+    listen 80 default_server;
+    listen [::]:80 default_server;
+    server_name localhost;
+
+    index index.html index.php;
+    error_log  /var/log/nginx/error.log;
+    access_log /var/log/nginx/access.log;
+
+    location / {
+        root   /usr/share/nginx/html;
+        index  index.html index.htm;
+    }
+
+    location /package/ {
+        root /workspace/package;
+        autoindex on;
+        allow all;
+    }
+
+    location ~ /\.ht {
+        deny  all;
+    }
+
+}
+```
+
 ## nginx configuration example - php/tomcat/python
 
 ```
