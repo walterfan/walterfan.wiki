@@ -96,6 +96,7 @@ Welcome to the walterfan wiki!
 * [nginx tips](nginx-tips)
 * [gstreamer tips](gstreamer-tips)
 * [curl tips](curl-tips)
+* [nvidia jetson tips](nvidia-jetson-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
