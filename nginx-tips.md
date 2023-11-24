@@ -3,7 +3,7 @@
 ## run nginx by docker
 * command
 ```
-sudo docker run -it --rm -d -p 80:80 --name web -v ~/vsftp:/usr/share/nginx/html nginx 
+sudo docker run -it --rm -d -p 80:80 --name web -v `pwd`:/usr/share/nginx/html -v ./site.conf:/etc/nginx/conf.d/default.conf nginx 
 ```
 
 * index.html
