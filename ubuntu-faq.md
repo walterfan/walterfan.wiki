@@ -1,3 +1,22 @@
+# General 
+
+## use mirror of ustc
+
+refer to https://mirrors.ustc.edu.cn/help/ubuntu.html
+
+```
+
+sudo sed -i 's@//.*archive.ubuntu.com@//mirrors.ustc.edu.cn@g' /etc/apt/sources.list
+
+sudo sed -i 's/ecloud-normalnetimprove-s4ni-zone.clouds.archive.ubuntu.com/mirrors.ustc.edu.cn/g' /etc/apt/sources.list
+
+sudo sed -i 's/security.ubuntu.com/mirrors.ustc.edu.cn/g' /etc/apt/sources.list
+
+sudo sed -i 's/http:/https:/g' /etc/apt/sources.list
+
+```
+
+
 # Module manage
 ```
 # list module
