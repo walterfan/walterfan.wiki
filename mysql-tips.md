@@ -1,5 +1,41 @@
 # Tips
 
+## start mysql in docker
+
+```
+docker run -d -p 3306:3306 
+--restart=always 
+--privileged=true 
+-v /data/mysql:/var/lib/mysql 
+-e MYSQL_ROOT_PASSWORD=123456 
+-e MYSQL_ROOT_HOST=% 
+-e MYSQL_DATABASE=report 
+--name mysql mysql:5.7-arm-8
+```
+
+* or use docker compose
+
+```
+
+version: "3"
+services:
+    db:
+      container_name: db
+      image: mysql
+      ports:
+       - "3306:3306"  
+      environment:
+         - MYSQL_ROOT_PASSWORD=mysql
+         - MYSQL_DATABASE=db
+
+      volumes:
+         - /home/${USER}/db/mysql/data:/var/lib/mysql
+         - /home/${USER}/db/mysql/init:/docker-entrypoint-initdb.d/:ro
+```
+
+https://stackoverflow.com/questions/29145370/how-can-i-initialize-a-mysql-database-with-schema-in-a-docker-container
+
+
 ## Cannot connect MySQL and got the following error
 
 ```
