@@ -22,9 +22,12 @@ services:
     db:
       container_name: db
       image: mysql
+      privileged: true
+      restart: always
       ports:
        - "3306:3306"  
       environment:
+         - MYSQL_ROOT_HOST=%
          - MYSQL_ROOT_PASSWORD=mysql
          - MYSQL_DATABASE=db
 
@@ -33,7 +36,7 @@ services:
          - /home/${USER}/db/mysql/init:/docker-entrypoint-initdb.d/:ro
 ```
 
-https://stackoverflow.com/questions/29145370/how-can-i-initialize-a-mysql-database-with-schema-in-a-docker-container
+refer to https://stackoverflow.com/questions/29145370/how-can-i-initialize-a-mysql-database-with-schema-in-a-docker-container
 
 
 ## Cannot connect MySQL and got the following error
