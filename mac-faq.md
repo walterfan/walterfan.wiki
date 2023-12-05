@@ -1,3 +1,10 @@
+# MAC FAQ
+
+## cannot connect internet
+
+system setting --> network --> add location: change other location to reset network setting if you use VPN or 梯子
+
+
 ## How to set brew mirror?
 
 refer to https://mirrors.ustc.edu.cn/help/brew.git.html
