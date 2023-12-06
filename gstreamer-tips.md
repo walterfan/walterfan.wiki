@@ -1,4 +1,10 @@
-# Gstreamer components
+# GStreamer components
+* Element
+* Pad
+* Bin
+* Bus
+* Pipeline
+
 ## Pad
 * [Pads and capabilities](https://gstreamer.freedesktop.org/documentation/application-development/basics/pads.html?gi-language=c#capabilities-of-a-pad)
 
@@ -14,27 +20,27 @@ gst-device-monitor-1.0 Video/Source:"image/jpeg, width=1920, height=1080"
 gst-device-monitor-1.0 Video/Source:"video/x-raw, width=1920, height=1080"
 ```
 
-* Set general debug level,
+* Set general debug level:
 
 ```sh
 export GST_DEBUG=6 #5
 export GST_DEBUG=GST_REGISTRY:6,GST_PLUGIN:6
 ```
 
-* Discover video file,
+* Discover video file:
 
 ```sh
 gst-discoverer-1.0 -v fat_bunny.ogg 
 ```
 
-Inpsect plugin,
+* Inspect plugin:
 
 ```sh
 gst-inspect-1.0 avdec_h264
 ```
 
 
-# Gstreamer Pipeline Samples
+# GStreamer Pipeline Samples
 
 ## Video
 
