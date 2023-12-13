@@ -30,6 +30,13 @@ $ echo The tiger cubs will meet on Tuesday after school | sed 's/tiger/wolf/'
 ```
 
 # Examples
+* 替换文件中的字符串
+
+```sh
+
+sed -i 's/old_string/new_string/g' input_file
+```
+
 * 删除文件中指定行数范围的内容
 ```
 sed -i <file> -re '<start>,<end>d'
