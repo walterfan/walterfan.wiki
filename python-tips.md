@@ -9,6 +9,13 @@ cat <<EOF > ~/.pip/pip.conf
  index-url = http://mirrors.aliyun.com/pypi/simple
 EOF
 ```
+
+* upgrade pip
+```
+pip -m venv venv
+source venv/bin/activate
+pip install --upgrade pip
+```
 ## Install anaconda by docker
 
 ```
