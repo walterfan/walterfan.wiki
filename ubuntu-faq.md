@@ -1,5 +1,10 @@
 # General 
 
+```
+sudo apt update
+sudo apt install build-essential libtool autoconf unzip wget cmake
+```
+
 ## use mirror of ustc
 
 refer to https://mirrors.ustc.edu.cn/help/ubuntu.html
