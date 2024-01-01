@@ -98,6 +98,7 @@ Welcome to the walterfan wiki!
 * [curl tips](curl-tips)
 * [nvidia jetson tips](nvidia-jetson-tips)
 * [linux kernel tips](linux-kernel-tips)
+* [quarkus tips](quarkus-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
