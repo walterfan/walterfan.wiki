@@ -27,7 +27,10 @@ conda config --set show_channel_urls yes
 conda install python=3.10
 conda create -n venv310 python=3.10
 conda activate venv310
+
 conda install jupyter
+conda install pandas
+
 #conda deactivate venv310
 ```
 
