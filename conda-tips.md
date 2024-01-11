@@ -34,6 +34,18 @@ conda install jupyter
 ## use jupyter notebook
 
 ```sh
+# start it
 jupyter notebook
+# generate config - $HOME/.jupyter/jupyter_notebook_config.py
+jupyter notebook --generate-config
+
+# set password
+jupyter notebook password
+
+# using ssl
+jupyter notebook --certfile=mycert.pem --keyfile mykey.key
 
 ```
+
+## Reference
+* https://jupyter-notebook.readthedocs.io/en/5.7.1/public_server.html
