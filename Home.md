@@ -99,6 +99,7 @@ Welcome to the walterfan wiki!
 * [nvidia jetson tips](nvidia-jetson-tips)
 * [linux kernel tips](linux-kernel-tips)
 * [quarkus tips](quarkus-tips)
+* [conda tips](conda-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
