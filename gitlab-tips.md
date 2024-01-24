@@ -12,3 +12,14 @@ sudo docker run --detach \
   --shm-size 256m \
   gitlab/gitlab-ce:latest
 ```
+
+## Install gitlab runner
+* refer to https://docs.gitlab.com/runner/install/linux-manually.html
+e.g. `wget https://gitlab-runner-downloads.s3.amazonaws.com/latest/deb/gitlab-runner_aarch64.deb`
+
+```sh
+
+curl -LJO "https://gitlab-runner-downloads.s3.amazonaws.com/latest/deb/gitlab-runner_${arch}.deb"
+dpkg -i gitlab-runner_<arch>.deb
+
+```
