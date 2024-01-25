@@ -10,7 +10,7 @@ Download the DeepStream 6.4 Jetson tar package deepstream_sdk_v6.4.0_jetson.tbz2
 Enter the following commands to extract and install the DeepStream SDK:
 
 ```sh
-$  sudo tar -xvf deepstream_sdk_v6.4.0_jetson.tbz2 -C /
+$ sudo tar -xvf deepstream_sdk_v6.4.0_jetson.tbz2 -C /
 $ cd /opt/nvidia/deepstream/deepstream-6.4
 $ sudo ./install.sh
 $ sudo ldconfig
