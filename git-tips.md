@@ -237,7 +237,9 @@ git rebase --continue
 
 ```
 
-## A DETACHED HEAD ON A GIT REPOSITORY
+## FAQ 
+
+### A DETACHED HEAD ON A GIT REPOSITORY
 
 * Create a branch called “temp” by typing: `git branch temp`
 * Switch over to your new branch by checking it out: `git checkout temp`
@@ -245,3 +247,12 @@ git rebase --continue
 * Switch back to the master branch: `git checkout master`
 * Now we delete our temp branch: `git branch -d temp`
 * Push our new changes to the remote repository: `git push origin master`
+
+### github ssh config
+
+```
+Host github.com
+    Hostname ssh.github.com
+    Port 443
+    User git
+```
