@@ -23,8 +23,10 @@ strace -c firefox
 ## How to generate core dump file
 
 ```
-ulimit -S -c 0
-sysctl -w kernel.core_pattern=/var/crash/core.%u.%e.%p
+#ulimit -S -c 0
+ulimit -c unlimited
+ulimit -c
+sudo sysctl -w kernel.core_pattern=/var/crash/core.%u.%e.%p
 ```
 
 # General Questions
