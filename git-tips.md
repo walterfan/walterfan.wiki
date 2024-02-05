@@ -166,6 +166,8 @@ git submodule init
 ```
 git submodule update --init --recursive
 
+git submodule update --init --recursive --remote --force
+
 git submodule update --remote
 
 git commit -a -m "update sub module" && git push origin master
