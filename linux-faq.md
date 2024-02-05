@@ -29,6 +29,32 @@ ulimit -c
 sudo sysctl -w kernel.core_pattern=/var/crash/core.%u.%e.%p
 ```
 
+It is better to write a shell to enable it by default
+
+```
+function enable_core_dump(){
+    echo pass|sudo -S whoami
+    sudo mkdir -p /var/core
+    sudo chmod 1777 /var/core
+    core_pattern="/home/${USER}/var/crash/core.%u.%e.%p"
+    
+    if ! grep -q "ulimit -c unlimited" ~/.bashrc; then
+        echo "ulimit -c unlimited" >> ~/.bashrc
+        source ~/.bashrc
+        echo "ulimit statement added to ~/.bashrc."
+    fi
+
+    if ! grep -q "kernel.core_pattern = ${core_pattern}" /etc/sysctl.d/10-custom.conf; then
+        echo "kernel.core_pattern = ${core_pattern}" | sudo tee -a /etc/sysctl.d/10-custom.conf
+        sudo sysctl -p
+        echo "Core pattern configuration added to /etc/sysctl.d/10-custom.conf."
+    fi
+}
+
+enable_core_dump
+```
+
+
 # General Questions
 
 ## How to find process with top memory or cpu 
