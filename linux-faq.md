@@ -54,6 +54,17 @@ function enable_core_dump(){
 enable_core_dump
 ```
 
+you can use the following command to generate a coredump file
+
+```
+kill -s SIGSEGV <PID>
+```
+such as
+
+```
+sleep 1 & kill -s SIGSEGV $!
+```
+
 
 # General Questions
 
