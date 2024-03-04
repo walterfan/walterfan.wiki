@@ -100,6 +100,7 @@ Welcome to the walterfan wiki!
 * [linux kernel tips](linux-kernel-tips)
 * [quarkus tips](quarkus-tips)
 * [conda tips](conda-tips)
+* [jenkins tips](jenkins-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
