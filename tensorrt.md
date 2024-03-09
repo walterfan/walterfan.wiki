@@ -9,4 +9,5 @@ After you have trained your deep learning model in a framework of your choice, T
 ![overview](https://github.com/walterfan/walterfan/assets/260126/f67cc249-2eaa-4cf5-965a-dace81c1d10b)
 
 ## Reference
+* https://developer.nvidia.com/tensorrt
 * https://docs.nvidia.com/deeplearning/tensorrt/quick-start-guide/index.html
