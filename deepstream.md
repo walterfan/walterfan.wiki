@@ -14,7 +14,7 @@ The DeepStream packages include:
 ### Prerequisites 
 - JetPack4.6 - https://developer.nvidia.com/embedded/jetpack 
 - CUDA (10.2)
-- TensorRT (8.0.1+)
+- [TensorRT](tensorrt) (8.0.1+)
 - OpenCV (4.1.1)
 - VisionWorks (1.6)
 
