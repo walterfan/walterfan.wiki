@@ -21,3 +21,4 @@ The DeepStream packages include:
 ## Reference
 * [DS Quick Guide](https://docs.nvidia.com/metropolis/deepstream/dev-guide/text/DS_Quickstart.html)
 * [DS Python Binding](https://github.com/NVIDIA-AI-IOT/deepstream_python_apps/blob/master/bindings/README.md)
+* [jetpack-sdk-463](https://developer.nvidia.com/jetpack-sdk-463)
