@@ -38,6 +38,7 @@ Welcome to the walterfan wiki!
 
 # [AI](AI)
 * [PyTorch](pytorch)
+* [tensorflow](tensorflow)
 * [DeepStream](deepstream):  [DeepStream FAQ](deepstream-faq), [DeepStream App](deepstream-app)
 * [TensorRT](tensorrt)
 
