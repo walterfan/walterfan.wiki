@@ -11,3 +11,6 @@ After you have trained your deep learning model in a framework of your choice, T
 ## Reference
 * https://developer.nvidia.com/tensorrt
 * https://docs.nvidia.com/deeplearning/tensorrt/quick-start-guide/index.html
+* https://developer.nvidia.com/blog/speeding-up-deep-learning-inference-using-tensorrt-updated/
+* https://docs.nvidia.com/metropolis/deepstream/dev-guide/text/DS_ref_app_deepstream.html
+* https://developer.nvidia.com/embedded/jetpack
