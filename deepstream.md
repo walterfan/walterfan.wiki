@@ -19,4 +19,5 @@ The DeepStream packages include:
 - VisionWorks (1.6)
 
 ## Reference
-* https://docs.nvidia.com/metropolis/deepstream/dev-guide/text/DS_Quickstart.html
+* [DS Quick Guide](https://docs.nvidia.com/metropolis/deepstream/dev-guide/text/DS_Quickstart.html)
+* [DS Python Binding](https://github.com/NVIDIA-AI-IOT/deepstream_python_apps/blob/master/bindings/README.md)
