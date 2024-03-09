@@ -4,6 +4,8 @@ NVIDIA® DeepStream Software Development Kit (SDK) is an accelerated AI framewor
 
 DeepStream 是一个加速的人工智能框架, 可用来构建智能视频分析 (IVA)管道
 
+![overview](https://github.com/walterfan/walterfan/assets/260126/9e31550a-44fd-4041-93ca-85512214ab08)
+
 ## DeepStream 6.0
 
 The DeepStream packages include:
