@@ -5,3 +5,4 @@
 
 ## Reference
 * https://www.cnblogs.com/dogfei/p/15092375.html#3111-input
+* https://github.com/cjslack/grok-debugger/blob/master/public/patterns/grok-patterns
