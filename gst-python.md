@@ -4,20 +4,26 @@
 ## Install Dependencies
 
 ```sh
-sudo apt-get install gstreamer-1.0
-sudo apt-get install gstreamer1.0-dev
-
-sudo apt-get install python3.6 python3.6-dev python-dev python3-dev
-sudo apt-get install python3-pip python-dev 
-sudo apt-get install python3.6-venv
-
-sudo apt-get install git autoconf automake libtool
-
-sudo apt-get install python3-gi python-gst-1.0 
-sudo apt-get install libgirepository1.0-dev
-sudo apt-get install libcairo2-dev gir1.2-gstreamer-1.0
+apt install python3-gi python3-dev python3-gst-1.0 python-gi-dev git meson \
+    python3 python3-pip python3.10-dev cmake g++ build-essential libglib2.0-dev \
+    libglib2.0-dev-bin libgstreamer1.0-dev libtool m4 autoconf automake libgirepository1.0-dev libcairo2-dev
 ```
 
+* install gst-python
+
+```sh
+sudo apt-get install -y apt-transport-https ca-certificates -y
+sudo update-ca-certificates
+
+# Build and install gst-python:
+
+cd 3rdparty/gstreamer/subprojects/gst-python/
+meson build
+meson configure
+cd build
+ninja
+ninja install
+```
 
 ## Install Gst-Python
 
