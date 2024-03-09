@@ -20,7 +20,12 @@ The DeepStream packages include:
 - OpenCV (4.1.1)
 - VisionWorks (1.6)
 
+## Application Architecture
+
+![Application Architecture](https://github.com/walterfan/walterfan/assets/260126/5de82861-f7be-4d22-81ef-f24fca98f5aa)
+
 ## Reference
 * [DS Quick Guide](https://docs.nvidia.com/metropolis/deepstream/dev-guide/text/DS_Quickstart.html)
 * [DS Python Binding](https://github.com/NVIDIA-AI-IOT/deepstream_python_apps/blob/master/bindings/README.md)
-* [jetpack-sdk-463](https://developer.nvidia.com/jetpack-sdk-463)
+* https://docs.nvidia.com/metropolis/deepstream/dev-guide/text/DS_ref_app_deepstream.html
+
