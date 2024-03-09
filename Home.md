@@ -38,6 +38,7 @@ Welcome to the walterfan wiki!
 
 # [AI](AI)
 * [DeepStream](deepstream):  [DeepStream FAQ](deepstream-faq)
+* [TensorRT](tensorrt)
 
 # Documentation
 ## Tutorial
