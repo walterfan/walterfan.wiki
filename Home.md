@@ -2,7 +2,6 @@ Welcome to the walterfan wiki!
 
 # Programming
 * [Algorithm](Algorithm)
-* [AI](AI)
 * [Architecture](Architecture)
 * Language: 
   - [C++](https://github.com/walterfan/beautiful_cpp/wiki)
@@ -36,6 +35,9 @@ Welcome to the walterfan wiki!
 * [ElasticSearch](elastic-search)
 * [LogStash](logstash)
 * [Kibana](kibana)
+
+# [AI](AI)
+* [DeepStream](deepstream):  [DeepStream FAQ](deepstream-faq)
 
 # Documentation
 ## Tutorial
