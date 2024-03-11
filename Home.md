@@ -116,6 +116,7 @@ Welcome to the walterfan wiki!
 * [quarkus tips](quarkus-tips)
 * [conda tips](conda-tips)
 * [jenkins tips](jenkins-tips)
+* [network tips](network-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
