@@ -2,6 +2,7 @@ Welcome to the walterfan wiki!
 
 # Programming
 * [Algorithm](Algorithm)
+* [OOP](OOP)
 * [Architecture](Architecture)
 * Language: 
   - [C++](https://github.com/walterfan/beautiful_cpp/wiki)
