@@ -1,7 +1,16 @@
 ## Installation
 
+# Requires the latest pip
+pip install --upgrade pip
+
+# Current stable release for CPU and GPU
+pip install tensorflow
+
 ```
-conda create -n tensorflow2.4
-conda activate tensorflow2.4
-pip install numpy Pillow pandas tensorflow
+
+or 
+
+```
+# docker pull tensorflow/tensorflow:latest  # Download latest stable image
+# docker run -it -p 8888:8888 tensorflow/tensorflow:latest-jupyter  # Start Jupyter server 
 ```
