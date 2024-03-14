@@ -5,7 +5,7 @@ Welcome to the walterfan wiki!
 * [OOP](OOP)
 * [Architecture](Architecture)
 * Language: 
-  - [C++](https://github.com/walterfan/beautiful_cpp/wiki)
+  - [C++](https://github.com/walterfan/beautiful_cpp/wiki): [GObject](gobject)
   - [Python](https://github.com/walterfan/beautiful_python/wiki)
   - [Java](java)
   - [Javascript](javascript): [react](react), [vue](vue)
