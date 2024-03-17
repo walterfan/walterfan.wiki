@@ -2,7 +2,9 @@
 
 NVIDIA® DeepStream Software Development Kit (SDK) is an accelerated AI framework to build intelligent video analytics (IVA) pipelines. 
 
-DeepStream 是一个加速的人工智能框架, 可用来构建智能视频分析 (IVA)管道
+DeepStream 是一个加速的人工智能框架, 可用来构建智能视频分析 [IVA](IVA)管道
+
+NVIDIA DeepStream lets you deploy deep learning models in intelligent video analytics (IVA) pipelines. This enables real time object detection, tracking, and classification. This is possible through a combination of tools such as [TensorRT](https://developer.nvidia.com/tensorrt), [Triton](https://developer.nvidia.com/nvidia-triton-inference-server), [Transfer Learning Toolkit](https://developer.nvidia.com/transfer-learning-toolkit) the [NVIDIA Codec SDK](https://developer.nvidia.com/nvidia-video-codec-sdk) and the [NVIDIA Optical Flow SDK](https://developer.nvidia.com/opticalflow-sdk).
 
 ![overview](https://github.com/walterfan/walterfan/assets/260126/9e31550a-44fd-4041-93ca-85512214ab08)
 
