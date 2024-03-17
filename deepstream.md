@@ -31,6 +31,6 @@ The DeepStream packages include:
 * [DS Python Binding](https://github.com/NVIDIA-AI-IOT/deepstream_python_apps/blob/master/bindings/README.md)
 * https://docs.nvidia.com/metropolis/deepstream/dev-guide/text/DS_ref_app_deepstream.html
 
-* [DeepStream SDK Website] (https://developer.nvidia.com/deepstream-sdk)
-* [Getting Started Guide] (https://developer.nvidia.com/deepstream-getting-started)
-* [GTC 2020: Visual Anomaly Detection using NVIDIA Deepstream IoT] (https://developer.nvidia.com/gtc/2020/video/s22675)
+* [DeepStream SDK Website](https://developer.nvidia.com/deepstream-sdk)
+* [Getting Started Guide](https://developer.nvidia.com/deepstream-getting-started)
+* [GTC 2020: Visual Anomaly Detection using NVIDIA Deepstream IoT](https://developer.nvidia.com/gtc/2020/video/s22675)
