@@ -98,6 +98,7 @@ Welcome to the walterfan wiki!
 * [webrtc-security-cheatsheet](webrtc-security-cheatsheet)
 * [h264-cheatsheet](h264-cheatsheet)
 * [Visual Studio Code Cheatsheet](visual-studio-code)
+* [gstreamer cheat sheet])(gstreamer-cheat-sheet)
 
 # Tips
 * [docker tips](docker-tips)
