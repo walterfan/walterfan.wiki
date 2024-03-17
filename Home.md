@@ -99,6 +99,7 @@ Welcome to the walterfan wiki!
 * [h264-cheatsheet](h264-cheatsheet)
 * [Visual Studio Code Cheatsheet](visual-studio-code)
 * [gstreamer cheat sheet](gstreamer-cheat-sheet)
+* [django cheat sheet](django-cheat-sheet)
 
 # Tips
 * [docker tips](docker-tips)
