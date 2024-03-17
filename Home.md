@@ -91,14 +91,14 @@ Welcome to the walterfan wiki!
 * [srs](srs)
 
 # Cheatsheet
-* [sed](sed)
-* [awk](awk)
+* [sed cheat sheet](sed)
+* [awk cheat sheet](awk)
 * [tshark-cheatsheet](tshark-cheatsheet)
 * [pytest-cheatsheet](pytest-cheatsheet)
 * [webrtc-security-cheatsheet](webrtc-security-cheatsheet)
 * [h264-cheatsheet](h264-cheatsheet)
 * [Visual Studio Code Cheatsheet](visual-studio-code)
-* [gstreamer cheat sheet])(gstreamer-cheat-sheet)
+* [gstreamer cheat sheet](gstreamer-cheat-sheet)
 
 # Tips
 * [docker tips](docker-tips)
