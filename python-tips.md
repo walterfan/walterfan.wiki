@@ -16,6 +16,17 @@ pip -m venv venv
 source venv/bin/activate
 pip install --upgrade pip
 ```
+## debug by pdb
+
+### 非侵入式方法（不用额外修改源代码，在命令行下直接运行就能调试）
+```
+python3 -m pdb filename.py
+```
+### 侵入式方法（需要在被调试的代码中添加一行代码然后再正常运行代码）
+```
+import pdb;pdb.set_trace()
+```
+
 ## Install anaconda by docker
 
 ```
