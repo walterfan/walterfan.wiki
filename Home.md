@@ -113,6 +113,7 @@ Welcome to the walterfan wiki!
 * [nodejs tips](nodejs-tips)
 * [C++ tips](cpp-tips)
 * [Python tips](python-tips)
+* [Java tips](java-tips)
 * [JS tips](js-tips)
 * [UML tips](uml-tips)
 * [Sphinx tips](sphinx-tips)
