@@ -43,7 +43,11 @@ docker run -i -t -p 8888:8888 continuumio/anaconda3 /bin/bash -c "\
 ```
 
 ## How to generate a requirements.txt file:
+
 ```
+pip freeze > requirements.txt
+
+# or
 pip install pipreqs
 pipreqs .
 ```
