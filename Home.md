@@ -133,6 +133,8 @@ Welcome to the walterfan wiki!
 * [conda tips](conda-tips)
 * [jenkins tips](jenkins-tips)
 * [network tips](network-tips)
+* [Go tips](go-tips)
+* [C++ tips](cpp-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
