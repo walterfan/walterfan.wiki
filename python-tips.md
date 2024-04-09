@@ -2,7 +2,7 @@
 
 ## setup pip mirror
 ```
-mkdir ~/.pip
+mkdir -p ~/.pip
 cat <<EOF > ~/.pip/pip.conf
  [global]
  trusted-host =  mirrors.aliyun.com
@@ -10,6 +10,19 @@ cat <<EOF > ~/.pip/pip.conf
 EOF
 ```
 
+或者
+```
+pip install -i https://mirrors.ustc.edu.cn/pypi/web/simple package
+```
+
+设为默认[](https://mirrors.ustc.edu.cn/help/pypi.html#id6)
+升级 pip 到最新的版本 (>=10.0.0) 后进行配置：
+
+# 使用本镜像站来升级 pip
+```
+pip install -i https://mirrors.ustc.edu.cn/pypi/web/simple pip -U
+pip config set global.index-url https://mirrors.ustc.edu.cn/pypi/web/simple
+```
 * upgrade pip
 ```
 pip -m venv venv
