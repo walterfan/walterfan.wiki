@@ -1,6 +1,20 @@
 # HowTo
-## How to get 
+## How to get the Largest Folder in the Root Directory:
 
+If you want to find the largest folder starting from the root directory (/), you can use the following command:
+```
+sudo du -a / | sort -n -r | head -n 1
+```
+
+* 显示当前目录下每个文件或目录的磁盘使用情况，并以人性化格式排序：
+```
+du -ah --max-depth=1 | sort -h
+```
+
+* 查找并显示当前目录下最大的10个文件的人性化大小：
+```
+du -a . --max-depth=1 | sort -h | head -n 10
+``
 ## How to list folder/files sorted by their size
 
 ```
