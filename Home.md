@@ -129,6 +129,7 @@ Welcome to the walterfan wiki!
 * [curl tips](curl-tips)
 * [nvidia jetson tips](nvidia-jetson-tips)
 * [linux kernel tips](linux-kernel-tips)
+* [linux network tips](linux-network-tips)
 * [quarkus tips](quarkus-tips)
 * [conda tips](conda-tips)
 * [jenkins tips](jenkins-tips)
