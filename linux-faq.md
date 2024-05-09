@@ -43,9 +43,10 @@ ulimit -c
 sudo sysctl -w kernel.core_pattern=/var/crash/core.%u.%e.%p
 ```
 
+
 It is better to write a shell to enable it by default
 
-```
+```sh
 function enable_core_dump(){
     echo pass|sudo -S whoami
     sudo mkdir -p /var/core
