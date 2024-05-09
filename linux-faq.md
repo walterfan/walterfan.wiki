@@ -14,7 +14,7 @@ du -ah --max-depth=1 | sort -h
 * 查找并显示当前目录下最大的10个文件的人性化大小：
 ```
 du -a . --max-depth=1 | sort -h | head -n 10
-``
+```
 ## How to list folder/files sorted by their size
 
 ```
@@ -29,7 +29,6 @@ seq 5 | xargs -n 1 echo "hello world"
 ## How to monitor application calls
 
 ```
-
 strace -c firefox
 
 ```
