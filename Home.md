@@ -136,6 +136,7 @@ Welcome to the walterfan wiki!
 * [network tips](network-tips)
 * [Go tips](go-tips)
 * [C++ tips](cpp-tips)
+* [ansible tips](ansible-tips)
 
 # FAQ
 * [Linux FAQ](linux-faq)
