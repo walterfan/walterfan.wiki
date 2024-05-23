@@ -90,10 +90,10 @@ $sudo apt-get install -y rng-tools5
 $sudo rngd -r /dev/urandom
 
 # 生成一对永不过期的公钥和私钥
-sudo gpg --quick-generate-key admin@hebin-robots.com default default never
+sudo gpg --quick-generate-key admin@fanyamin.com default default never
 
 # 通过公钥来加密文件 ~/.vault.gpg
-gpg -e -r admin@hebin-robots.com /home/hebin/echopilot/.vault
+gpg -e -r admin@fanyamin.com ~/.vault
 
 # 通过私钥来解密
 sudo gpg -d ~/.vault.gpg
