@@ -82,6 +82,22 @@ Kali Linux
 * Wireshark 这个地球人都知道
 * Maltego 情报搜集工具
 
+# FAQ
+
+## how to encrypt text by gpg
+```
+$sudo apt-get install -y rng-tools5
+$sudo rngd -r /dev/urandom
+
+# 生成一对永不过期的公钥和私钥
+sudo gpg --quick-generate-key admin@hebin-robots.com default default never
+
+# 通过公钥来加密文件 ~/.vault.gpg
+gpg -e -r admin@hebin-robots.com /home/hebin/echopilot/.vault
+
+# 通过私钥来解密
+sudo gpg -d ~/.vault.gpg
+
 # Reference
 *   OWASP's [XSS (Cross Site Scripting) Prevention Cheat Sheet](https://www.owasp.org/index.php/XSS_(Cross_Site_Scripting)_Prevention_Cheat_Sheet)
 *   OWASP Guide to Building Secure Web Applications and Web Services, Chapter 8: [Data Validation](https://www.owasp.org/index.php/Data_Validation)
