@@ -97,7 +97,7 @@ gpg -e -r admin@hebin-robots.com /home/hebin/echopilot/.vault
 
 # 通过私钥来解密
 sudo gpg -d ~/.vault.gpg
-
+```
 # Reference
 *   OWASP's [XSS (Cross Site Scripting) Prevention Cheat Sheet](https://www.owasp.org/index.php/XSS_(Cross_Site_Scripting)_Prevention_Cheat_Sheet)
 *   OWASP Guide to Building Secure Web Applications and Web Services, Chapter 8: [Data Validation](https://www.owasp.org/index.php/Data_Validation)
