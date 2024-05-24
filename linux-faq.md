@@ -1,5 +1,46 @@
 # HowTo
-## How to get the Largest Folder in the Root Directory:
+## How to get the Largest file/folder in the Root Directory:
+
+To list files in a directory sorted by size on Ubuntu, you can use the `ls` command along with some additional options and pipes to other commands for sorting. Here are a few methods:
+
+**Method 1: Using `ls` with `-l` and `-s` options**
+
+```sh
+ls -lSr
+```
+
+- `-l`: Use the long listing format.
+- `-S`: Sort by file size.
+- `-r`: Reverse the order (largest last).
+
+**Method 2: Using `du` and `sort`**
+
+First, use `du` to get the disk usage of files and then sort the output:
+
+```sh
+du -a | sort -n -r | head -n 10
+```
+
+- `-a`: Show file sizes in addition to directory sizes.
+- `sort -n -r`: Sort numerically and reverse the order to show the largest files at the top.
+- `head -n 10`: Show only the top 10 largest files.
+
+**Method 3: Using `find` and `du`**
+
+You can also use `find` to list files and pipe the output to `du`:
+
+```sh
+find . -type f -exec du -ch {} + | sort -hr | head -n 10
+```
+
+- `find . -type f`: Find all files in the current directory and subdirectories.
+- `-exec du -ch {} +`: Execute `du` on each file to get human-readable sizes and total sizes for each directory.
+- `sort -hr`: Sort by size in human-readable format (`-h`) and reverse the order (`-r`).
+- `head -n 10`: Limit the output to the top 10 largest files.
+
+Remember to replace `.` with the path to the directory you want to list files from if you're not in the directory you're interested in.
+
+**Note**: The `du` command may take some time to execute if you have a large number of files or very deep directory structures.
 
 If you want to find the largest folder starting from the root directory (/), you can use the following command:
 ```
