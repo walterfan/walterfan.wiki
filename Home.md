@@ -140,6 +140,7 @@ Welcome to the walterfan wiki!
 
 # FAQ
 * [Bash FAQ](bash-faq)
+* [Flask FAQ](flask-faq)
 * [Linux FAQ](linux-faq)
 * [Ubuntu FAQ](ubuntu-faq)
 * [Windows FAQ](windows-faq)
