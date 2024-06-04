@@ -71,7 +71,7 @@ class CustomerForm(FlaskForm):
 ## how to pagination in flask page
 
 ```
-{% for p in pagination.iter_pages() %}
+    {% for p in pagination.iter_pages() %}
         {% if p %}
             {% if p == pagination.page %}
             <li class="active">
