@@ -139,6 +139,7 @@ Welcome to the walterfan wiki!
 * [ansible tips](ansible-tips)
 
 # FAQ
+* [Bash FAQ](bash-faq)
 * [Linux FAQ](linux-faq)
 * [Ubuntu FAQ](ubuntu-faq)
 * [Windows FAQ](windows-faq)
