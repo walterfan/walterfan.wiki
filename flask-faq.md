@@ -22,3 +22,48 @@ class CustomerForm(FlaskForm):
     danger_style={'class': 'btn btn-danger', 'style': 'font-size: 1.1em'}
 
 ```
+
+## how to traverse a list and display them as a table
+
+```
+
+<div  class="container">
+      <table class="table table-striped">
+        <thead>
+            <tr>
+                <th scope="col">#</th>
+                <th scope="col">name</th>
+                <th scope="col">desc</th>
+                <th scope="col">password</th>
+                <th scope="col">link</th>
+                <th scope="col">md5sum</th>
+
+                <th scope="col"><a href="{{ url_for('tool.upload_package') }}">
+                    <i class="material-icons">
+                        add_circle_outline
+                    </i></a>
+            </th>
+            </tr>
+        </thead>
+        <tbody>
+      {% for package in packages %}
+
+      <tr>
+            <td scope="row">{{loop.index}}</td>
+            <td>{{ package.package_name }}</td>
+            <td>{{ package.package_desc }}</td>
+            <td>{{ package.package_pwd }}</td>
+            <td>
+                <a href="{{ package.download_url }}">link since {{ package.create_time }}
+                to {{ package.download_deadline }}</a></td>
+            <td>{{ package.md5sum }}</td>
+            <td>
+              <a href="{{ url_for('tool.delete_package', package_id=package.package_id) }}"
+                  class="material-icons">delete</a>
+          </td>
+        </tr>
+      {% endfor %}
+    </table>
+
+  </div>
+```
