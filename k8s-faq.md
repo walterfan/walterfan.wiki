@@ -1,5 +1,48 @@
 # Primer
 
+
+## 如何查看所有 namespace 中的所有 Services?
+
+要查看Kubernetes集群中所有命名空间（namespaces）里的所有服务（Services），你可以使用`kubectl`命令行工具。以下是具体的步骤和命令：
+
+1. **查看所有命名空间中的Services**：
+   使用`kubectl`命令的`--all-namespaces`选项来列出所有命名空间中的Services。命令如下：
+   ```sh
+   kubectl get services --all-namespaces
+   ```
+
+   这个命令会返回集群中所有命名空间的Services列表。
+
+2. **使用更详细的输出**：
+   如果你想获取更详细的信息，比如每个Service的状态和类型，可以使用`-o wide`选项：
+   ```sh
+   kubectl get services --all-namespaces -o wide
+   ```
+
+3. **过滤特定命名空间的Services**：
+   如果你只想查看特定命名空间中的Services，可以省略`--all-namespaces`选项，并指定命名空间：
+   ```sh
+   kubectl get services -n <namespace>
+   ```
+
+   其中`<namespace>`是你想要查看的命名空间名称。
+
+4. **使用标签过滤**：
+   如果你想要基于标签过滤Services，可以使用`-l`选项：
+   ```sh
+   kubectl get services --all-namespaces -l <label-selector>
+   ```
+
+   其中`<label-selector>`是用于匹配的标签选择器。
+
+5. **查看Services的详细信息**：
+   要获取特定Service的详细信息，可以使用`describe`命令：
+   ```sh
+   kubectl describe services --all-namespaces
+   ```
+
+这些命令将帮助你查看Kubernetes集群中所有命名空间中的所有服务。记得在使用这些命令之前，确保你的`kubectl`配置正确，并且你有足够的权限来访问集群。
+
 ## How to get pods info
 
 在Kubernetes（k8s）集群上查看运行的服务通常涉及几个步骤，这里提供一些基本的命令和方法：
