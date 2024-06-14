@@ -4,21 +4,23 @@
 
 > Ubuntu 16.04+、Debian 8+、CentOS 7+
 
-创建或修改 `/etc/docker/daemon.json`：
-
-```bash
-sudo mkdir -p /etc/docker
-sudo tee /etc/docker/daemon.json <<-'EOF'
+$vi /etc/docker/daemon.json
 {
+    "runtimes": {
+        "nvidia": {
+            "path": "nvidia-container-runtime",
+            "runtimeArgs": []
+        }
+    },
     "registry-mirrors": [
-        "https://dockerproxy.com",
-        "https://docker.mirrors.ustc.edu.cn",
-        "https://docker.nju.edu.cn"
-    ]
+        "https://docker.m.daocloud.io/",
+        "https://docker.nju.edu.cn/",
+        "https://mirror.baidubce.com/"
+  ]
+
 }
-EOF
-sudo systemctl daemon-reload
-sudo systemctl restart docker
+$sudo systemctl daemon-reload
+$sudo systemctl restart docker
 ```
 
 
