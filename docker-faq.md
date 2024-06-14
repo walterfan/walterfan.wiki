@@ -4,7 +4,7 @@
 
 > Ubuntu 16.04+、Debian 8+、CentOS 7+
 ```sh
-$vi /etc/docker/daemon.json
+$sudo vi /etc/docker/daemon.json
 {
     "runtimes": {
         "nvidia": {
