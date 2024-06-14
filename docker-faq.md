@@ -3,7 +3,7 @@
 ## how to set mirror and cache of docker hub
 
 > Ubuntu 16.04+、Debian 8+、CentOS 7+
-
+```sh
 $vi /etc/docker/daemon.json
 {
     "runtimes": {
