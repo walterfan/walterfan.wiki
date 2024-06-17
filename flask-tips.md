@@ -1,4 +1,28 @@
-# How to use db migrate
+# Flask Tips
+
+## Build docker image for flask app
+
+```
+
+FROM python:slim
+
+COPY requirements.txt requirements.txt
+RUN pip install -r requirements.txt
+RUN pip install gunicorn pymysql cryptography
+
+COPY app app
+COPY migrations migrations
+COPY app.py config.py startup.sh ./
+RUN chmod a+x startup.sh
+
+ENV FLASK_APP app.py
+RUN flask translate compile
+
+EXPOSE 5000
+ENTRYPOINT ["./startup.sh"]
+```
+
+## How to use db migrate
 
 Flask-Migrate 是一个数据库迁移工具，它基于 Alembic 并集成到 Flask 应用中，使得数据库模式的版本控制和迁移变得更加简单。以下是 Flask-Migrate 的基本使用方法：
 
