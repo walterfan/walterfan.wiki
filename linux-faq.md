@@ -1,4 +1,16 @@
 # HowTo
+## how to set mirror 
+* ubuntu
+```
+sudo sed -i 's@//.*archive.ubuntu.com@//mirrors.ustc.edu.cn@g' /etc/apt/sources.list
+```
+
+* debian
+
+```
+sed -i 's/deb.debian.org/mirrors.ustc.edu.cn/g' /etc/apt/sources.list.d/debian.sources
+```
+
 ## How to get the Largest file/folder in the Root Directory:
 
 To list files in a directory sorted by size on Ubuntu, you can use the `ls` command along with some additional options and pipes to other commands for sorting. Here are a few methods:
