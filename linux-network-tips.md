@@ -91,3 +91,65 @@ Keep in mind that deleting the default route can disconnect you from the interne
 Also, note that routes added via the `ip` command are not persistent across reboots. If you want to make this change permanent, you would need to configure your network interface file or use a network management tool that supports persistent configuration on your system. For example, in `/etc/network/interfaces` or by using `netplan` if you are using a newer version of Ubuntu that utilizes this tool for network configuration.
 
 If you're using `netplan`, you would modify the YAML configuration file for your network interface and then apply the changes with `netplan apply`. If you're not sure which tool your system uses, you can check the `/etc/netplan/` directory for `netplan` configurations or `/etc/network/interfaces` for traditional network interface configurations.
+
+## 如何永久添加或修改路由表
+
+在较新的Ubuntu版本中，`/etc/sysconfig/network-scripts/` 目录已经被弃用，取而代之的是使用`/etc/network/`目录来配置网络设置。如果您想永久添加或修改路由表，可以在`/etc/network/interfaces`文件中设置静态路由，或者使用`netplan`配置文件（如果您的系统使用的是netplan进行网络配置）。
+
+以下是使用`netplan`配置静态路由的方法：
+
+1. 打开或创建一个`.yaml`配置文件，通常位于`/etc/netplan/01-netcfg.yaml`（您可以根据需要更改文件名，但路径应保持在`/etc/netplan/`下）。
+
+2. 在该文件中添加路由配置。例如，要添加一个默认路由，您可以使用以下配置：
+
+```yaml
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    enp3s0:
+      dhcp4: no
+      addresses:
+        - 192.168.1.100/24
+      routes:
+        - to: 0.0.0.0/0
+          via: 192.168.1.1
+          on-link: true
+```
+
+在这个例子中，`enp3s0`是网络接口的名称，`192.168.1.100/24`是静态IP地址，`192.168.1.1`是网关的IP地址。
+
+3. 保存并关闭文件。
+
+4. 应用配置更改：
+
+```bash
+sudo netplan apply
+```
+
+如果您的系统使用的是传统的`/etc/network/interfaces`文件进行网络配置，您可以按照以下步骤添加静态路由：
+
+1. 打开`/etc/network/interfaces`文件。
+
+2. 在文件中添加以下行来配置默认路由：
+
+```bash
+auto eno1
+iface eno1 inet static
+    address 192.168.1.100
+    netmask 255.255.255.0
+    gateway 192.168.1.1
+    up route add default gw 192.168.1.1
+```
+
+在这个例子中，`eno1`是网络接口的名称，`192.168.1.100`是静态IP地址，`192.168.1.1`是网关的IP地址。
+
+3. 保存并关闭文件。
+
+4. 重启网络服务以应用更改：
+
+```bash
+sudo systemctl restart networking
+```
+
+请注意，您需要根据您的系统配置和网络接口的实际名称来调整上述示例中的配置。您可以使用`ip addr`命令查看网络接口的名称。
