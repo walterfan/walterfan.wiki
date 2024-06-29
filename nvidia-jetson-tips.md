@@ -98,6 +98,8 @@ or
 
 ## how to compile program on x86 server and run the program on jetson that use arm architect?
 
+refer to https://docs.nvidia.com/jetson/l4t-multimedia/cross_platform_support.html
+
 To compile a program on an x86 server and run it on an NVIDIA Jetson device that uses the ARM architecture, you can follow these steps:
 
 1. **Set Up Cross-Compilation Toolchain:**
