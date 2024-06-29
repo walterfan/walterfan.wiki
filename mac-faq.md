@@ -1,5 +1,36 @@
 # MAC FAQ
 
+## How to connect remote host and enable xforward 
+```
+$> brew info xquartz
+xquartz: 2.8.1 (auto_updates)
+https://www.xquartz.org/
+/usr/local/Caskroom/xquartz/2.8.1 (103.5MB)
+...
+Verify your .ssh_config:
+
+$> cat ~/.ssh/config
+Host *
+    ForwardX11 yes
+    ForwardX11Trusted yes
+    ForwardAgent yes
+Start your X11 app or service:
+
+$> launchctl start org.xquartz.startx
+
+$> launchctl list | grep -i quart
+96701   -9  org.xquartz.startx
+
+Export your X11 Server:
+
+$> export DISPLAY=localhost:0.0
+Connect to your remote host and test:
+
+$> ssh -Y remote_host
+Last login: Mon Apr 26 13:14:01 2021 from host
+$> xclock
+```
+
 ## cannot connect internet
 
 system setting --> network --> add location: change other location to reset network setting if you use VPN or 梯子
