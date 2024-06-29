@@ -1,5 +1,17 @@
 # Nvidia Jetson Tips
 
+## [What is Jetson?](https://developer.nvidia.com/embedded/faq#what-is-jetson)
+
+NVIDIA® Jetson is the world's leading platform for [AI at the edge](https://www.nvidia.com/en-us/autonomous-machines/). It combines high-performance, low-power compute modules with the NVIDIA AI software stack. It’s the ideal platform for advanced robotics and other autonomous products.
+
+For more information, see the NVIDIA Jetson [Developer Site](https://developer.nvidia.com/embedded). For product datasheets and other technical collateral, see the [Jetson Download Center](https://developer.nvidia.com/embedded/downloads).
+
+## [What is JetPack?](https://developer.nvidia.com/embedded/faq#what-is-jetpack)
+
+NVIDIA JetPack SDK provides the foundation for building AI applications on Jetson. It bundles all the Jetson platform software, including TensorRT, cuDNN, CUDA Toolkit, VPI, GStreamer, and OpenCV, all built on top of Jetson Linux (L4T) with LTS Linux kernel.
+
+See [this link](https://developer.nvidia.com/embedded/develop/software) for information about JetPack and all the Jetson software.
+
 ## how to check jetpack version
 ```
 sudo apt-cache show nvidia-jetpack
@@ -200,3 +212,6 @@ Here's how you would cross-compile and run it on a Jetson device:
    ```
 
 This should display `Hello, Jetson!` on your Jetson device.
+
+## Reference
+* https://docs.nvidia.com/jetson/archives/r34.1/DeveloperGuide/index.html
