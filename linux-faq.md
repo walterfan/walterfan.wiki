@@ -1,4 +1,56 @@
 # HowTo
+## How to limit the file size of syslog?
+
+在Ubuntu系统中，限制syslog文件大小可以通过修改rsyslog的配置文件来实现。以下是具体的步骤和方法：
+
+1. **临时清除LOG文件**：如果你需要立即释放磁盘空间，可以通过重定向操作来清空`/var/log/syslog`文件。例如，使用以下命令：
+   ```
+   sudo su; > /var/sys/kern.log
+   ```
+   这将会清空`/var/log/syslog`文件，但请注意，这将丢失所有现有的日志数据。
+
+2. **修改LOG配置文件**：要限制`/var/log/syslog`文件的大小，需要编辑`/etc/rsyslog.d/50-default.conf`文件，并设置固定的日志文件大小。你可以添加或修改配置，例如：
+   ```
+   .*;auth,authpriv.none       -/var/log/syslog
+   ```
+   并添加一个`$outchannel`指令来定义输出通道的名称、文件名、最大大小和达到最大大小时执行的命令。例如：
+   ```
+   $outchannel mysyslog,/var/log/syslog,1048576
+   *.*;auth,authpriv.none  :omfile:$mysyslog
+   ```
+   这里`1048576`表示1MB的大小限制。如果文件达到这个大小，rsyslogd将执行`action-on-max-size`命令，然后重新打开文件并重试。
+
+3. **使用logrotate进行日志轮转**：logrotate是一个系统守护进程，用于管理日志文件的轮转。你可以编辑`/etc/logrotate.d/rsyslog`配置文件，添加`size`指令来限制轮转文件的大小，例如：
+   ```
+   /var/log/syslog {
+       rotate 7
+       size 100k
+       daily
+       missingok
+       notifempty
+       delaycompress
+       compress
+       postrotate
+           /usr/lib/rsyslog/rsyslog-rotate
+   endscript
+   ```
+   这将限制轮转后的日志文件大小不超过100kB，并每天进行一次轮转。
+
+4. **重启rsyslog服务**：修改配置后，需要重启rsyslog服务以使更改生效：
+   ```
+   sudo systemctl restart rsyslog.service
+   ```
+   或者使用：
+   ```
+   sudo service rsyslog restart
+   ```
+   然后，你可以通过以下命令检查rsyslog服务的状态：
+   ```
+   systemctl status rsyslog.service
+   ```
+
+通过上述步骤，你可以有效地限制Ubuntu系统中syslog文件的大小，防止日志文件无限制增长占用过多磁盘空间。
+
 ## how to set mirror 
 * ubuntu
 ```
