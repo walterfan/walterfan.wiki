@@ -12,6 +12,13 @@ NVIDIA JetPack SDK provides the foundation for building AI applications on Jetso
 
 See [this link](https://developer.nvidia.com/embedded/develop/software) for information about JetPack and all the Jetson software.
 
+
+## What is Vulkan?
+
+Vulkan® is a low-level API that gives direct GPU access to developers who want the ultimate control. With a simpler, thinner driver, Vulkan has less latency and overhead than traditional OpenGL® or OpenGL® ES. Vulkan has efficient multithreading capabilities with multi-core CPUs that keep the graphics pipeline loaded, enabling a new level of performance on existing hardware.
+
+Vulkan is the first new-generation graphics and compute API that is cross platform. This allows developers to create applications for a variety of PC and mobile devices and operating systems. Like OpenGL, Vulkan is an open, royalty-free standard for any platform to adopt. For developers who prefer to remain on OpenGL, NVIDIA continues to maintain and support OpenGL and OpenGL ES.
+
 ## how to check jetpack version
 ```
 sudo apt-cache show nvidia-jetpack
