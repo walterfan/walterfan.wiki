@@ -128,6 +128,7 @@ Welcome to the walterfan wiki!
 * [gstreamer tips](gstreamer-tips)
 * [curl tips](curl-tips)
 * [nvidia jetson tips](nvidia-jetson-tips)
+* [nvidia deepstream tips](deepstream-tips)
 * [linux kernel tips](linux-kernel-tips)
 * [linux network tips](linux-network-tips)
 * [quarkus tips](quarkus-tips)
