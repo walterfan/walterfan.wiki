@@ -27,7 +27,9 @@ Welcome to the walterfan wiki!
 * [PSP](PSP)
 * [TSP](TSP)
 
-## [MDD](MDD): [MDD FAQ](https://github.com/walterfan/mdd/wiki/mdd-faq)
+## [MDD](MDD)
+
+* [MDD FAQ](https://github.com/walterfan/mdd/wiki/mdd-faq)
 
 ### MDD related tools
 * [Telegraf](telegraf)
