@@ -21,7 +21,7 @@ A complete build environment need lots of the software to support.
 ## How
 
 1. Download the [Bootlin toolchain binaries ](https://developer.nvidia.com/embedded/jetson-linux) from the NVIDIA Jetson Linux home page.
-2. uncompress tool chain as below
+2. Uncompress tool chain as below
 
 ```
 $ mkdir $HOME/l4t-gcc
@@ -29,7 +29,41 @@ $ cd $HOME/l4t-gcc
 $ tar xf aarch64--glibc--stable-2020.08-1.tar.bz2
 ```
 
-3. Setting the CROSS_COMPILE Environment Variable 
+3. Copy or mount necessary header and libraries files
+
+* copy headers and libraries
+```
+$scp -r /usr/include user@host:/home/user/cross_compile_deps/aarch64-linux-gnu/include
+ 
+$scp -r /usr/lib/aarch64-linux-gnu user@host:/home/user/cross_compile_deps/aarch64-linux-gnu/lib
+```
+
+* or mount it from arm host to x86 host
+
+  - arm host
+```
+$ sudo apt update
+$ sudo apt install nfs-kernel-server
+$ sudo vim /etc/exports
+/ *(rw,sync,no_subtree_check, no_root_squash)
+$ sudo exportfs -a 
+$ sudo systemctl restart nfs-kernel-server.service
+$ sudo exportfs
+/ (world)
+```
+  - x86 host
+
+```
+$ sudo apt update
+$ sudo apt install nfs-common
+$ sudo mkdir –p /mnt/rootfs
+$ sudo /etc/fstab
+x.x.x.x:/ /mnt/rootfs nfs defaults 0 0
+$ sudo mount –t nfs $arm_host:/ /mnt/rootfs
+$ ls /mnt/rootfs/
+```
+
+4. Setting the CROSS_COMPILE Environment Variable 
 
 ```
 $ export CROSS_COMPILE=$HOME/l4t-gcc/bin/aarch64-buildroot-linux-gnu-
@@ -38,7 +72,7 @@ $ export CROSS_COMPILE_DEPS_PATH=$HOME/cross_compile_deps/aarch64-linux-gnu
 $ export CROSS_COMPILE_TOOL_CHAIN=$HOME/l4t-gcc
 
 ```
-4. change CMakeLists.txt
+5. change CMakeLists.txt
 
 ```
 cmake_minimum_required(VERSION 3.10)
