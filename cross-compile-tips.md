@@ -17,3 +17,23 @@ Target platform have less storage and less memory to sustain running a big proje
 Not all the system for target platform has the resources to support compile natively. 
 * Flexibility
 A complete build environment need lots of the software to support.
+
+## How
+
+1. Download the [Bootlin toolchain binaries ](https://developer.nvidia.com/embedded/jetson-linux) from the NVIDIA Jetson Linux home page.
+2. uncompress tool chain as below
+
+```
+$ mkdir $HOME/l4t-gcc
+$ cd $HOME/l4t-gcc
+$ tar xfvz  
+```
+
+### Setting the CROSS_COMPILE Environment Variable 
+
+```
+$ export CROSS_COMPILE=$HOME/l4t-gcc/bin/aarch64-buildroot-linux-gnu-
+```
+
+## Reference
+* https://ftp.gnu.org/pub/old-gnu/Manuals/ld-2.9.1/html_node/ld_3.html
