@@ -50,6 +50,7 @@ if($ENV{CROSS_COMPILE_FLAG} MATCHES "true")
     message("define cross compile chain when compiled in x86_64 platform.")
     set(CMAKE_C_COMPILER $ENV{CROSS_COMPILE}gcc)
     set(CMAKE_CXX_COMPILER $ENV{CROSS_COMPILE}g++)
+    set(CMAKE_EXE_LINKER_FLAGS "${CMAKE_EXE_LINKER_FLAGS} -Wl,-rpath-link,$ENV{CROSS_COMPILE_PATH}/lib:$ENV{CROSS_COMPILE_TOOL_CHAIN}/lib)")
 
      message("variable CROSS_COMPILE_DEPS_PATH JETPACK_VERSION 4.5.1")
      include_directories(SYSTEM $ENV{CROSS_COMPILE_PATH}/include)
