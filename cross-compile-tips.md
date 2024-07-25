@@ -29,11 +29,43 @@ $ cd $HOME/l4t-gcc
 $ tar xf aarch64--glibc--stable-2020.08-1.tar.bz2
 ```
 
-### Setting the CROSS_COMPILE Environment Variable 
+3. Setting the CROSS_COMPILE Environment Variable 
+
+
+$ export CROSS_COMPILE=$HOME/l4t-gcc/bin/aarch64-buildroot-linux-gnu-
+$ export CROSS_COMPILE_FLAG=true
+$ export CROSS_COMPILE_DEPS_PATH=$HOME/cross_compile_deps/aarch64-linux-gnu
+$ export CROSS_COMPILE_TOOL_CHAIN=$HOME/l4t-gcc
 
 ```
-$ export CROSS_COMPILE=$HOME/l4t-gcc/bin/aarch64-buildroot-linux-gnu-
+4. change CMakeLists.txt
+
+```
+cmake_minimum_required(VERSION 3.10)
+set(PROJECT_NAME waltertest)
+project(${PROJECT_NAME})
+
+if($ENV{CROSS_COMPILE_FLAG} MATCHES "true")
+    # cross compile chain
+    message("define cross compile chain when compiled in x86_64 platform.")
+    set(CMAKE_C_COMPILER $ENV{CROSS_COMPILE}gcc)
+    set(CMAKE_CXX_COMPILER $ENV{CROSS_COMPILE}g++)
+
+     message("variable CROSS_COMPILE_DEPS_PATH JETPACK_VERSION 4.5.1")
+     include_directories(SYSTEM $ENV{CROSS_COMPILE_PATH}/include)
+     # glib
+     include_directories(SYSTEM $ENV{CROSS_COMPILE_PATH}/include/glib-2.0)
+     include_directories(SYSTEM $ENV{CROSS_COMPILE_PATH}/include/glib-2.0/include)
+
+     link_directories($ENV{CROSS_COMPILE_PATH}/lib)
+     link_directories($ENV{CROSS_COMPILE_TOOL_CHAIN}/lib/)
+endif()
+
 ```
 
 ## Reference
 * https://ftp.gnu.org/pub/old-gnu/Manuals/ld-2.9.1/html_node/ld_3.html
+* [GCC FAQ Entry](https://gcc.gnu.org/faq.html#rpath)
+* [libstdc++ Manual Entry](https://gcc.gnu.org/onlinedocs/libstdc++/manual/using_dynamic_or_shared.html#manual.intro.using.linkage.dynamic)
+* [ld man page](https://man7.org/linux/man-pages/man1/ld.1.html)
+* [ld.so man page](https://man7.org/linux/man-pages/man8/ld.so.8.html)
