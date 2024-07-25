@@ -138,6 +138,7 @@ Welcome to the walterfan wiki!
 * [Go tips](go-tips)
 * [C++ tips](cpp-tips)
 * [ansible tips](ansible-tips)
+* [cross compile tips](cross-compile-tips)
 
 # FAQ
 * [Bash FAQ](bash-faq)
