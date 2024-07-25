@@ -26,7 +26,7 @@ A complete build environment need lots of the software to support.
 ```
 $ mkdir $HOME/l4t-gcc
 $ cd $HOME/l4t-gcc
-$ tar xfvz  
+$ tar xf aarch64--glibc--stable-2020.08-1.tar.bz2
 ```
 
 ### Setting the CROSS_COMPILE Environment Variable 
