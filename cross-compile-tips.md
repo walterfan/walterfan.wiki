@@ -51,6 +51,7 @@ $ sudo systemctl restart nfs-kernel-server.service
 $ sudo exportfs
 / (world)
 ```
+  
   - x86 host
 
 ```
