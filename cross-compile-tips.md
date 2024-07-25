@@ -52,7 +52,7 @@ if($ENV{CROSS_COMPILE_FLAG} MATCHES "true")
     set(CMAKE_CXX_COMPILER $ENV{CROSS_COMPILE}g++)
     set(CMAKE_EXE_LINKER_FLAGS "${CMAKE_EXE_LINKER_FLAGS} -Wl,-rpath-link,$ENV{CROSS_COMPILE_PATH}/lib:$ENV{CROSS_COMPILE_TOOL_CHAIN}/lib)")
 
-     message("variable CROSS_COMPILE_DEPS_PATH JETPACK_VERSION 4.5.1")
+     message("CROSS_COMPILE_DEPS_PATH=${CROSS_COMPILE_DEPS_PATH} ")
      include_directories(SYSTEM $ENV{CROSS_COMPILE_PATH}/include)
      # glib
      include_directories(SYSTEM $ENV{CROSS_COMPILE_PATH}/include/glib-2.0)
