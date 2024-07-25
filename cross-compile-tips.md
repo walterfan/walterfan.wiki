@@ -31,7 +31,7 @@ $ tar xf aarch64--glibc--stable-2020.08-1.tar.bz2
 
 3. Setting the CROSS_COMPILE Environment Variable 
 
-
+```
 $ export CROSS_COMPILE=$HOME/l4t-gcc/bin/aarch64-buildroot-linux-gnu-
 $ export CROSS_COMPILE_FLAG=true
 $ export CROSS_COMPILE_DEPS_PATH=$HOME/cross_compile_deps/aarch64-linux-gnu
@@ -56,9 +56,9 @@ if($ENV{CROSS_COMPILE_FLAG} MATCHES "true")
      # glib
      include_directories(SYSTEM $ENV{CROSS_COMPILE_PATH}/include/glib-2.0)
      include_directories(SYSTEM $ENV{CROSS_COMPILE_PATH}/include/glib-2.0/include)
-
+     # lib path
      link_directories($ENV{CROSS_COMPILE_PATH}/lib)
-     link_directories($ENV{CROSS_COMPILE_TOOL_CHAIN}/lib/)
+     link_directories($ENV{CROSS_COMPILE_TOOL_CHAIN}/lib)
 endif()
 
 ```
