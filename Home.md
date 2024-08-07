@@ -4,6 +4,7 @@ Welcome to the walterfan wiki!
 * [Algorithm](Algorithm)
 * [OOP](OOP)
 * [Architecture](Architecture)
+* [Cheat sheet](https://github.com/walterfan/unforgettable_cheat_sheet)
 * Language: 
   - [C++](https://github.com/walterfan/beautiful_cpp/wiki): [GObject](gobject)
   - [Python](https://github.com/walterfan/beautiful_python/wiki)
