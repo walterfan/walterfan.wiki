@@ -6,12 +6,6 @@
 ```sh
 $sudo vi /etc/docker/daemon.json
 {
-    "runtimes": {
-        "nvidia": {
-            "path": "nvidia-container-runtime",
-            "runtimeArgs": []
-        }
-    },
     "registry-mirrors": [
         "https://docker.m.daocloud.io/",
         "https://docker.nju.edu.cn/",
