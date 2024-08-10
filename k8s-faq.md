@@ -1,9 +1,14 @@
 # Primer
 
-## how to create a pod
-
+## how to create a pod from image
+* refer to https://github.com/cloudnativedevops/demo/tree/main/hello
 ```
+# build and push image
+docker image build -t hellogo .
+docker image tag hellogo walterfan/hellogo
+docker login
 docker image push walterfan/hellogo
+# run a pod for the image
 kubectl run demo --image=walterfan/hellogo --port=9999 --labels app=demo
 kubectl port-forward pod/demo 9999:8888
 curl -v http://localhost:9999/
