@@ -15,6 +15,12 @@ curl -v http://localhost:9999/
 kubectl delete pod demo
 ```
 
+## how to get deploments
+
+```
+kubectl get deployments --all-namespaces
+```
+
 ## 如何查看所有 namespace 中的所有 Services?
 
 要查看Kubernetes集群中所有命名空间（namespaces）里的所有服务（Services），你可以使用`kubectl`命令行工具。以下是具体的步骤和命令：
