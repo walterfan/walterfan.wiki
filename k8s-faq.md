@@ -1,5 +1,14 @@
 # Primer
 
+## how to create a pod
+
+```
+docker image push walterfan/hellogo
+kubectl run demo --image=walterfan/hellogo --port=9999 --labels app=demo
+kubectl port-forward pod/demo 9999:8888
+curl -v http://localhost:9999/
+kubectl delete pod demo
+```
 
 ## 如何查看所有 namespace 中的所有 Services?
 
