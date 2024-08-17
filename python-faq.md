@@ -196,9 +196,8 @@ range：python2返回列表；python3是可迭代对象
 
 1.记录日志：装饰器可以用于记录函数的调用信息，包括输入参数和返回值。这对于调试和性能分析非常有用。
 
- 
 
-```
+```python
 def log(func):
     def wrapper(*args, **kwargs):
         print(f"Calling function {func.__name__}")
@@ -217,7 +216,7 @@ add(1, 2)  # 输出：Calling function add  Function add returned 3
 
 2.计时：装饰器可以用于测量函数的执行时间。这对于性能优化和代码分析很有帮助。
 
-```
+```python
 import time
 
 def timer(func):
@@ -240,7 +239,7 @@ fibonacci(10)  # 输出：Function fibonacci took 0.001234567 seconds to run
 
 3.缓存：装饰器可以用于缓存函数的计算结果，以便在相同的输入参数下避免重复计算。这对于提高性能和减少计算时间很有帮助。
 
-```
+```python
 def cache(func):
     cached_results = {}
     def wrapper(*args, **kwargs):
@@ -261,11 +260,11 @@ factorial(5)  # 输出：120
 
 4.认证和权限控制：装饰器可以用于验证用户的身份和权限，以确保只有授权用户才能访问某些功能。这在Web应用程序和API开发中非常常见。
 
-## 闭包的使用场景？
+## 29. 闭包的使用场景？
 
 1.保留状态信息：闭包可以用来保存函数的状态信息，使函数在不同调用之间保持一致的状态。
 
-```
+```python
 def counter():
     count = 0
     
@@ -287,7 +286,7 @@ print(c())  # 输出: 3
 
 2.实现私有变量：由于闭包的特性，内部函数可以访问外部函数的变量，但外部函数无法直接访问内部函数的变量。
 
-```
+```python
 def private_variable(value):
     def get():
         return value
@@ -311,7 +310,7 @@ print(get_value())  # 输出: 20
 
 3.封装函数逻辑：闭包可以将一些逻辑封装在内部函数中，并提供一个简洁的接口给外部调用。
 
-```
+```python
 def fibonacci():
     a, b = 0, 1
     
