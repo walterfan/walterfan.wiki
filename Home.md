@@ -160,3 +160,5 @@ Welcome to the walterfan wiki!
 * [GStreamer FAQ](gstreamer-faq)
 * [DeepStream FAQ](deepstream-faq)
 * [nlohmann-json-faq](nlohmann-json-faq)
+* [C++ FAQ](cpp-faq)
+* [Python FAQ](python-faq)
