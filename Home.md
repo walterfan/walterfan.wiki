@@ -142,6 +142,7 @@ Welcome to the walterfan wiki!
 * [C++ tips](cpp-tips)
 * [ansible tips](ansible-tips)
 * [cross compile tips](cross-compile-tips)
+* [cerery tips](cerery-tips)
 
 # FAQ
 * [Bash FAQ](bash-faq)
