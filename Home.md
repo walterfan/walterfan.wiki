@@ -7,7 +7,7 @@ Welcome to the walterfan wiki!
 * [Cheat sheet](https://github.com/walterfan/unforgettable_cheat_sheet)
 * Language: 
   - [C++](https://github.com/walterfan/beautiful_cpp/wiki): [GObject](gobject)
-  - [Python](https://github.com/walterfan/beautiful_python/wiki)
+  - [Python](https://github.com/walterfan/beautiful_python/wiki): [FastAPI](fastapi)
   - [Java](java)
   - [Javascript](javascript): [react](react), [vue](vue)
   - [TypeScript](typescript)
