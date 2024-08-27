@@ -103,6 +103,7 @@ Welcome to the walterfan wiki!
 * [Visual Studio Code Cheatsheet](visual-studio-code)
 * [gstreamer cheat sheet](gstreamer-cheat-sheet)
 * [django cheat sheet](django-cheat-sheet)
+* [celery cheat sheet](celery-cheat-sheet)
 
 # Tips
 * [docker tips](docker-tips)
