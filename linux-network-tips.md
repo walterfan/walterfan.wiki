@@ -92,6 +92,13 @@ Also, note that routes added via the `ip` command are not persistent across rebo
 
 If you're using `netplan`, you would modify the YAML configuration file for your network interface and then apply the changes with `netplan apply`. If you're not sure which tool your system uses, you can check the `/etc/netplan/` directory for `netplan` configurations or `/etc/network/interfaces` for traditional network interface configurations.
 
+
+### add ip route
+
+```
+sudo ip route add default via 192.168.104.1 dev eth0 proto static metric 100 
+```
+
 ## 如何永久添加或修改路由表
 
 在较新的Ubuntu版本中，`/etc/sysconfig/network-scripts/` 目录已经被弃用，取而代之的是使用`/etc/network/`目录来配置网络设置。如果您想永久添加或修改路由表，可以在`/etc/network/interfaces`文件中设置静态路由，或者使用`netplan`配置文件（如果您的系统使用的是netplan进行网络配置）。
