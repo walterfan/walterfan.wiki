@@ -90,7 +90,7 @@ set FLASK_APP=your_app_file.py
 
 请注意，上述步骤是基于你已经有一个 Flask 应用并且已经配置了数据库 URI 的情况。在实际操作中，你可能需要根据你的具体需求和环境进行适当的调整。
 
-# mini application skeleton
+## mini application skeleton
 
 ```
 README.txt
@@ -107,4 +107,24 @@ module/views.py
 module/models.py
 module/forms.py
 module/errors.py
+```
+
+## how to resolve db migration failure?
+
+* delete from alembic_version where version_num = 'xxx'
+  for example
+
+```
+   sqlite> select * from alembic_version;
+   1f6698ae2298
+   sqlite> delete from alembic_version where version_num='1f6698ae2298';
+   sqlite>.quit
+```
+
+then
+
+```
+   flask db stamp head
+   flask db migrate
+   flask db upgrade
 ```
