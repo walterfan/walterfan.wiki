@@ -44,9 +44,7 @@ def update_item(item_id: int, item: Item):
 
 * get weather
 
-```python
-
-# server: provide weather api
+ - server: provide weather api
 
 ```python
 
@@ -67,7 +65,7 @@ async def weather(city: str):
     return {"weather": weather_info}
 ```
 
-* client: Access the weather API
+  - client: Access the weather API
 
 ```
 def get_weather(token, city):
