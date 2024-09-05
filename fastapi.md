@@ -42,6 +42,44 @@ def update_item(item_id: int, item: Item):
 
 ```
 
+* get weather
+
+```python
+
+# server: provide weather api
+
+```python
+
+async def get_weather(city: str) -> str:
+    api_key = os.getenv("WEATHER_API_KEY")
+    url = f"http://api.weatherapi.com/v1/current.json?key={api_key}&q={city}&aqi=no"
+    async with httpx.AsyncClient() as client:
+        response = await client.get(url)
+        data = response.json()
+        if response.status_code == 200:
+            return f"City: {data['location']['name']}, Temperature: {data['current']['temp_c']}°C"
+        else:
+            return "Weather data not available."
+
+@app.get("/weather")
+async def weather(city: str):
+    weather_info = await get_weather(city)
+    return {"weather": weather_info}
+```
+
+* client: Access the weather API
+
+```
+def get_weather(token, city):
+    headers = {"Authorization": f"Bearer {token}"}
+    params = {"city": city}
+    response = requests.get(get_web_url("weather_url"), headers=headers, params=params)
+    if response.status_code == 200:
+        print(f"Weather in {city}:", response.json()["weather"])
+    else:
+        print("Failed to get weather:", response.text)
+```
+
 ## Cheat sheet
 
 ### 1. Installation:
