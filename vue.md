@@ -18,7 +18,7 @@ it generates
 
 ## Examples
 
-```
+```js
 import { createApp, ref } from 'vue'
 
 createApp({
@@ -34,4 +34,24 @@ createApp({
     Count is: {{ count }}
   </button>
 </div>
+```
+
+## Single File Component
+
+```js
+
+<script setup>
+import { ref } from 'vue'
+const count = ref(0)
+</script>
+
+<template>
+  <button @click="count++">Count is: {{ count }}</button>
+</template>
+
+<style scoped>
+button {
+  font-weight: bold;
+}
+</style>
 ```
