@@ -17,6 +17,9 @@ $sudo systemctl daemon-reload
 $sudo systemctl restart docker
 ```
 
+## How to run docker with non-root user
+
+https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user
 
 ## How to add tag for an existed image
 
