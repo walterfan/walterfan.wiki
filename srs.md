@@ -7,13 +7,26 @@
 * DASH
 * LLHLS
 
-
-
 ## Repo
 
 https://github.com/ossrs/srs
 
+## Build
+* install dependencies
 
+```shell
+$ sudo apt-get install python python-dev
+$ sudo apt-get install net-tools
+$ sudo apt-get install -y cmake
+$ sudo apt-get install build-essential
+
+## installation
+
+```shell
+
+$ git clone https://github.com/ossrs/srs.git && cd srs/trunk
+$ ./configure && make
+```
 
 # FAQ
 ## WebRTC push and pull media stream
