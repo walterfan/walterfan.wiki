@@ -1,3 +1,30 @@
+## Get call stack
+
+```
+#include <exception>
+#include <execinfo.h>
+#include <sstream>
+
+std::string get_stack_trace() {
+    void *array[10];
+    size_t size;
+    char **strings;
+    size_t i;
+
+    size = backtrace(array, 10);
+    strings = backtrace_symbols(array, size);
+    std::ostringstream oss;
+    oss << "Stack trace:" << std::endl;
+    for (i = 0; i < size; i++) {
+        oss << strings[i] << std::endl;
+    }
+
+    free(strings);
+    return oss.str();
+}
+
+```
+
 ## Cross Compile
 
 ```
