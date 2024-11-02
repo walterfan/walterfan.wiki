@@ -12,7 +12,7 @@ kubectl describe pod hello-node
 kubectl apply -f hellonode_svc.yaml
 kubectl get svc
 kubectl delete pod hello-node
-kubectl delete svc hello-svc
+kubectl delete svc hello-node-svc
 
 ```
 
