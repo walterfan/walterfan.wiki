@@ -1,5 +1,17 @@
 # Primer
 
+## Shotcuts
+
+```shell
+
+kubectl get nodes
+kubectl config get-contexts
+kubectl get pods
+kubectl describe pod hello-node
+kubectl delete pod hello-node
+
+```
+
 ## how to create a pod from image
 * refer to https://github.com/cloudnativedevops/demo/tree/main/hello
 ```
