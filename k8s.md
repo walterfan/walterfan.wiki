@@ -18,3 +18,6 @@
 ### Ingress
 
 用于定义域名与 Service 的关系。外面的请求进来，集群的 Ingress Controller(nginx) 根据请求的域名对应的 Ingress 资源取得所指向的 Service，再通过 Service 定义的 label 筛选出对应的 Pod，并且将请求反代到其中的某个 Pod 上
+
+## FAQ
+* [K8S FAQ](k8s-faq)
