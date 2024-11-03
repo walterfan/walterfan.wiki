@@ -1,9 +1,11 @@
 ## Basic
 
-* Role
-* Context
-* Task
-* Format
+* System Prompt: 
+  - Role of LLM and yourself
+* User Prompt:
+  - Context: background of the task or question
+  - Task: What do you want LLM to do?
+  - Expectation: What output will satisfy you?
 
 ## Elements
 * Instruction - a specific task or instruction you want the model to perform
