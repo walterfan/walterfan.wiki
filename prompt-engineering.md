@@ -1,11 +1,11 @@
 ## Basic
 
 * System Prompt: 
-  - Role of LLM and yourself
+  - Role and capability of LLM and yourself
 * User Prompt:
   - Context: background of the task or question
-  - Task: What do you want LLM to do?
-  - Expectation: What output will satisfy you?
+  - Action: What do you want LLM to do?
+  - Result expectation: What output style and format?
 
 ## Elements
 * Instruction - a specific task or instruction you want the model to perform
