@@ -14,8 +14,13 @@
 ## Tips
 ![image](https://github.com/user-attachments/assets/ef9bcf98-b74a-442e-85d7-527f54f6f4d6)
 
-### zero-shot
+### zero-shot 零样本
 ![image](https://github.com/user-attachments/assets/d2cfd907-4c18-458b-a238-a2a585172f43)
 
-### few-shot
-![image](https://github.com/user-attachments/assets/f65b2156-8655-4ae4-8d26-6c9da4a1ab23)
+### few-shot 少量样本
+![image](https://github.com/user-attachments/assets/7e77da34-312e-4315-89b3-1ee374141d87)
+
+### Thought Generation 思维生成
+
+![image](https://github.com/user-attachments/assets/3adf2c99-3a1d-49e9-a96b-2a7bd07d7416)
+
