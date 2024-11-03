@@ -46,6 +46,8 @@ Welcome to the walterfan wiki!
 * [tensorflow](tensorflow)
 * [DeepStream](deepstream):  [DeepStream FAQ](deepstream-faq), [DeepStream App](deepstream-app)
 * [TensorRT](tensorrt)
+* [LangChain](langchain)
+* [Prompt Engineering](prompt-engineering)
 
 # Media
 * [Video](video): [IVA](IVA)
