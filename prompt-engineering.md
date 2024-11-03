@@ -22,13 +22,20 @@ R-CAR
 
 ![image](https://github.com/user-attachments/assets/99135b27-3b1c-490a-8a20-fbb9a4471c57)
 
+### R-CAR framework
+
+Role | `扮演一名在前后端经验丰富的全栈程序员和科普博客作者。`
+Context | `该博客的受众是喜欢软件开发的爱好者, 以及想提高技术水平与视野的专业程序员。`
+Action | `提供可观测性工程的概念,框架与代码库的概述，包括各个框架与代码库的优缺点。通过实际案例和案例研究来说明这些框架的最佳实践。`
+Result | `在回复时，使用轻松幽默, 深入浅出的写作风格, 并以 Markdown 格式输出。`
+
+
 ### CRISPE Prompt Framework
 * Capacity and Role: What role (or roles) should ChatGPT act as?
 * Insight: Provides the behind the scenes insight, background, and context to your request.
 * Statement: What you are asking ChatGPT to do.
 * Personality: The style, personality, or manner you want ChatGPT to respond in.
 * Experiment: Asking ChatGPT to provide multiple examples to you.
-
 
 ### example 1
 
@@ -41,13 +48,6 @@ Personality | `When responding, use a mix of the writing styles of Andrej Karpat
 Experiment | `Give me multiple different examples.`
 
 
-步骤 | 示例提示
--- | --
-能力和角色 | `扮演一名在前后端经验丰富的全栈程序员和科普博客作者。`
-洞察 | `该博客的受众是喜欢软件开发的爱好者, 以及想提高技术水平与视野的专业程序员。`
-陈述 | `提供可观测性工程的概念,框架与代码库的概述，包括各个框架与代码库的优缺点。通过实际案例和案例研究来说明这些框架的最佳实践。`
-个性 | `在回复时，使用轻松幽默, 深入浅出的写作风格, 并以 Markdown 格式输出。`
-实验 | `给我多个不同的示例。`
 
 ## Tips
 ![image](https://github.com/user-attachments/assets/ef9bcf98-b74a-442e-85d7-527f54f6f4d6)
