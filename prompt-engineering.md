@@ -24,3 +24,11 @@
 
 ![image](https://github.com/user-attachments/assets/3adf2c99-3a1d-49e9-a96b-2a7bd07d7416)
 
+### Ensembling 组装
+
+![image](https://github.com/user-attachments/assets/324f0d55-d392-41cb-ba06-7685d29e5eba)
+
+### self-criticism 自我批评
+
+![image](https://github.com/user-attachments/assets/1a30fabf-5135-4ec4-83eb-881d8d0b7758)
+
