@@ -1,5 +1,17 @@
 # FAQ
 
+## how to download docker image, export and import it
+
+```
+docker pull --platform linux/amd64  gcr.io/k8s-minikube/kicbase:v0.0.45
+# export 
+docker save -o kicbase.v0.0.45.tar gcr.io/k8s-minikube/kicbase:v0.0.45
+gzip kicbase.v0.0.45.tar
+# import
+docker load -i kicbase.v0.0.45.tar.gz
+
+```
+
 ## how to set mirror and cache of docker hub
 
 > Ubuntu 16.04+、Debian 8+、CentOS 7+
