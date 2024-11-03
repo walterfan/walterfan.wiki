@@ -11,6 +11,11 @@
 * Input Data - the input or question that we are interested to find a response for
 * Output Indicator - the type or format of the output.
 
+## Framework
+
+![image](https://github.com/user-attachments/assets/99135b27-3b1c-490a-8a20-fbb9a4471c57)
+
+
 ## Tips
 ![image](https://github.com/user-attachments/assets/ef9bcf98-b74a-442e-85d7-527f54f6f4d6)
 
