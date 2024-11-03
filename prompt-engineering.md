@@ -17,6 +17,12 @@
 
 ![image](https://github.com/user-attachments/assets/99135b27-3b1c-490a-8a20-fbb9a4471c57)
 
+### CRISPE Prompt Framework
+* Capacity and Role: What role (or roles) should ChatGPT act as?
+* Insight: Provides the behind the scenes insight, background, and context to your request.
+* Statement: What you are asking ChatGPT to do.
+* Personality: The style, personality, or manner you want ChatGPT to respond in.
+* Experiment: Asking ChatGPT to provide multiple examples to you.
 
 ## Tips
 ![image](https://github.com/user-attachments/assets/ef9bcf98-b74a-442e-85d7-527f54f6f4d6)
