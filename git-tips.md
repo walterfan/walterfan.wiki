@@ -266,7 +266,7 @@ Host github.com
 git checkout release/202410
 git pull origin release/202410
 git reset --hard origin/release/202410
-git tag -a release/v202410 -m "release of echopilot in 202410"
+git tag -a release/v202410 -m "release in 202410"
 git push origin release/v202410
 
 ```
