@@ -61,3 +61,7 @@
 
 ![image](https://github.com/user-attachments/assets/5e7df05f-8462-4880-8a04-ef538f4886d5)
 
+## 异常
+
+![image](https://github.com/user-attachments/assets/d183818c-e10c-49c2-b88d-2a807f4250e5)
+
