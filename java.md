@@ -45,6 +45,8 @@
 
 ### 双亲委派加载机制
 
+* 保证类的安全性与唯一性
+
 ![image](https://github.com/user-attachments/assets/cd314c69-a7f2-476c-880a-2223c1766f42)
 
 
