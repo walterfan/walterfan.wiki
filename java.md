@@ -34,3 +34,7 @@
   - ServerSocketChannel: 
 * Buffer 缓冲区
   - ByteBuffer, CharBuffer, IntBuffer, LongBuffer, DoubleBuffer, FloatBuffer, ShortBuffoer
+
+## Java Class Loader
+
+![image](https://github.com/user-attachments/assets/c01fa927-3e95-4d1d-a90b-abae6a5c54d4)
