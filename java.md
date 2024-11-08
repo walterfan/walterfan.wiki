@@ -53,3 +53,11 @@
 
 ![image](https://github.com/user-attachments/assets/cda53f20-f48b-4ef5-b906-4349e58716fe)
 
+### Hashmap
+
+![image](https://github.com/user-attachments/assets/841f0eef-9380-40e2-acc1-334b7a30707c)
+
+### ConcurrentHashMap
+
+![image](https://github.com/user-attachments/assets/5e7df05f-8462-4880-8a04-ef538f4886d5)
+
