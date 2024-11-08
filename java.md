@@ -35,11 +35,16 @@
 * Buffer 缓冲区
   - ByteBuffer, CharBuffer, IntBuffer, LongBuffer, DoubleBuffer, FloatBuffer, ShortBuffoer
 
-## Java Class 加载过程
+## Java Class 加载
 
 ![image](https://github.com/user-attachments/assets/c01fa927-3e95-4d1d-a90b-abae6a5c54d4)
 
-## 类加载器
+### 类加载器
 
 ![image](https://github.com/user-attachments/assets/779a0d49-6063-4d2e-90ea-7c2e58278eed)
+
+### 双亲委派加载机制
+
+![image](https://github.com/user-attachments/assets/cd314c69-a7f2-476c-880a-2223c1766f42)
+
 
