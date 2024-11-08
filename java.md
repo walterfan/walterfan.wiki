@@ -11,3 +11,21 @@
 
 ![image](https://github.com/user-attachments/assets/d6aacaba-39eb-437c-9295-9b2e4801ae4f)
 
+## BIO
+
+面向流, 阻塞模式
+
+* File
+* OutputStream
+* InputStream
+* Writer
+* Reader
+* Serializable
+
+## NIO
+
+面向缓冲区, 非阻塞模式
+
+* Selector 选择器: 监听多个 channel 的事件
+* Channel 通道
+* Buffer 缓冲区
