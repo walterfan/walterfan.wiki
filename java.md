@@ -28,4 +28,9 @@
 
 * Selector 选择器: 监听多个 channel 的事件
 * Channel 通道
+  - FileChannel: 文件 IO
+  - DatagramChannel: UDP
+  - SocketChannel: TCP
+  - ServerSocketChannel: 
 * Buffer 缓冲区
+  - ByteBuffer, CharBuffer, IntBuffer, LongBuffer, DoubleBuffer, FloatBuffer, ShortBuffoer
