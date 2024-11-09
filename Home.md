@@ -8,7 +8,7 @@ Welcome to the walterfan wiki!
 * Language: 
   - [C++](https://github.com/walterfan/beautiful_cpp/wiki): [GObject](gobject)
   - [Python](https://github.com/walterfan/beautiful_python/wiki): [FastAPI](fastapi)
-  - [Java](java), [spring](spring), [quarkus](quarkus)
+  - [Java](java), [spring](spring), [quarkus](quarkus), [Java Tips](java-tips), [Java FAQ](java-faq)
   - [Javascript](javascript): [react](react), [vue](vue)
   - [TypeScript](typescript)
   - [go](go)
