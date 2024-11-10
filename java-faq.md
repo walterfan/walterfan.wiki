@@ -169,3 +169,158 @@ Spring AOP 的实现过程概述如下：
 
 这种 AOP 实现方式在解耦和减少重复代码方面非常有用，尤其适合需要多处重复实现的功能（如日志、事务、权限检查等）。
 
+spring boot 的启动过程 
+
+Spring Boot 的启动过程是一个非常完整的生命周期管理过程，从准备环境、加载配置、初始化上下文到启动 Web 服务器，再到启动完成后等待请求处理。通过这种架构，Spring Boot 实现了高度的自动化和便捷的配置管理，使开发者能够快速构建、配置和启动应用。 启动过程涉及了多个组件的初始化与自动配置，但总体上可以分为几个主要步骤。从高层次来看，启动过程包括以下步骤：
+
+
+**1. 准备阶段：启动类加载器与设置启动环境**
+
+  
+Spring Boot 应用程序从 main 方法启动。典型的启动类如下：
+
+  
+```
+@SpringBootApplication
+public class Application {
+    public static void main(String[] args) {
+        SpringApplication.run(Application.class, args);
+    }
+}
+```
+ 
+
+* SpringApplication.run() 方法启动应用。这是 Spring Boot 应用的核心入口。
+* SpringApplication **类**用于引导和配置 Spring 应用的上下文。
+
+
+**主要执行步骤：**
+
+
+* 检查运行环境，创建或识别 Spring 的 ApplicationContext。
+* 通过 SpringApplication 的静态初始化代码加载默认的配置（例如 application.properties、application.yml）。
+
+
+**2. 创建 SpringApplication 实例**
+
+
+在 SpringApplication.run() 中，首先创建 SpringApplication 实例：
+
+
+* 设置应用类型：Spring Boot 会根据类路径中的依赖自动判断应用是 Servlet 应用还是 Reactive 应用。
+* 配置 ApplicationContext：选择合适的 ApplicationContext 类型。Web 应用默认使用 AnnotationConfigServletWebServerApplicationContext，非 Web 应用则使用 AnnotationConfigApplicationContext。
+* 加载应用程序的初始化类：SpringApplication 会找到实现了 ApplicationContextInitializer 接口的所有类。
+
+**3. 调用 run() 方法******
+
+进入 run() 方法后，Spring Boot 执行启动的主要流程：
+
+**3.1 创建并配置 Environment**
+
+SpringApplication 会创建一个 Environment 对象，它表示当前应用的运行环境，包含系统属性、环境变量、命令行参数等。主要步骤包括：
+
+* **加载外部配置**：例如 application.properties、application.yml 文件。
+* 将命令行参数绑定到 Environment 中，允许在启动时传入参数来覆盖默认配置。
+
+
+**3.2 创建 ApplicationContext**
+
+
+SpringApplication 根据应用类型创建合适的 ApplicationContext，并将 Environment 与 ApplicationContext 进行关联。ApplicationContext 是 Spring 的核心容器，用于管理 Bean 生命周期与依赖注入等。
+
+
+**3.3 准备 ApplicationContext******
+
+
+在 ApplicationContext 初始化过程中，Spring Boot 会加载 Bean、执行配置文件并完成自动配置。
+
+
+* **加载并注册所有 Bean**：@SpringBootApplication 注解会触发 @ComponentScan 扫描，注册应用中的所有组件（例如 @Component、@Service、@Repository 等）。
+
+* **执行自动配置**：Spring Boot 自动配置通过 @EnableAutoConfiguration 注解激活，加载自动配置类并按条件初始化相关 Bean。比如，在类路径中有 spring-boot-starter-web 依赖时，Spring Boot 会自动配置 DispatcherServlet、EmbeddedWebServer 等 Web 相关的组件。
+
+  
+
+
+**3.4 加载 ApplicationRunner 和 CommandLineRunner**
+
+
+• ApplicationRunner 和 CommandLineRunner 是 Spring Boot 提供的两个接口，它们允许在 Spring 应用启动后立即执行一些代码。
+
+• CommandLineRunner 接收 String 类型的参数，ApplicationRunner 接收 ApplicationArguments 对象。
+
+
+**3.5 初始化生命周期事件广播**
+
+  
+Spring Boot 使用 SpringApplicationRunListeners 监听应用启动的不同阶段并广播事件。这些事件包括：
+
+
+• ApplicationStartingEvent：应用开始启动时发布。
+
+• ApplicationEnvironmentPreparedEvent：Environment 准备完成时发布。
+
+• ApplicationContextInitializedEvent：ApplicationContext 准备完成时发布。
+
+• ApplicationPreparedEvent：ApplicationContext 加载完成，Bean 已经定义，但未实例化时发布。
+
+• ApplicationStartedEvent：应用启动完成且所有 Bean 已实例化时发布。
+
+• ApplicationReadyEvent：应用完全启动并准备好处理请求时发布。
+
+• ApplicationFailedEvent：应用启动失败时发布。
+
+
+
+开发者可以通过实现 ApplicationListener 来监听这些事件并执行相应的操作。
+
+  
+**4. 刷新 ApplicationContext**
+  
+
+在 ApplicationContext 完成准备后，Spring Boot 会调用 ApplicationContext 的 refresh() 方法。这一步非常重要，因为它会完成以下几件事：
+
+  
+
+* 初始化所有单例 Bean。
+* 扫描并注册所有 Bean，并进行依赖注入。
+* 注册 BeanPostProcessor 和 BeanFactoryPostProcessor，实现 Bean 的进一步初始化。
+
+
+这一步完成后，应用的主配置类、所有依赖的 Bean 和相关的自动配置都已初始化并加载。
+
+  
+**5. 启动 Web 服务器（Web 应用特有）**
+
+
+如果是 Web 应用，Spring Boot 会启动内嵌的 Web 服务器（如 Tomcat、Jetty 或 Undertow），并将 DispatcherServlet 注册到 Servlet 上下文中：
+
+
+* 内嵌服务器实例化并启动：比如，TomcatServletWebServerFactory 会启动嵌入式 Tomcat。
+* 配置 DispatcherServlet：Spring Boot 自动为 Web 应用注册一个 DispatcherServlet 来处理 HTTP 请求。
+
+  
+**6. 调用 CommandLineRunner 和 ApplicationRunner**
+
+
+当 Spring 应用启动完成后，Spring Boot 会检查并执行所有实现了 CommandLineRunner 和 ApplicationRunner 的 Bean。
+
+
+* 如果应用中定义了多个 CommandLineRunner 或 ApplicationRunner，可以通过 @Order 注解控制它们的执行顺序。
+
+
+**7. 应用进入运行状态**
+
+
+到这里，Spring Boot 应用已完全启动，所有 Bean 已初始化并准备好接收请求。此时，应用进入运行状态，等待处理客户端请求。
+
+ 
+**8. 关闭应用程序（Graceful Shutdown）**
+
+  
+当应用程序接收到关闭信号（例如 SIGTERM），Spring Boot 会执行关闭过程：
+
+* **调用** DisposableBean **的** destroy() **方法**：会释放资源和执行 Bean 的清理操作。
+* **关闭 Web 服务器**：如果应用是 Web 应用，Spring Boot 会优雅地关闭 Web 服务器并等待当前请求处理完成。
+* **发布** ContextClosedEvent **事件**：让监听器可以响应关闭事件。
+* **销毁** ApplicationContext：销毁所有 Bean，并清理 ApplicationContext 中的资源。
