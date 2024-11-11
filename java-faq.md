@@ -1,5 +1,11 @@
 # FAQ
 
+## Synchronized 与 Lock 的区别
+
+Synchronized 是重量级锁, 同步对象时, 对象头中的 mark word 指向对象对应的那个 monitor 的地址, 线程可以占有或者释放 monitor
+
+Lock 是接口, 增加了适应性自旋锁, 轻量级锁和偏向销
+
 ## 在 Spring 容器中，Bean 的生命周期是怎样的
 
 在 Spring 容器中，Bean 的生命周期包含一系列步骤，容器会负责从 Bean 的创建到销毁的整个过程。理解这些步骤有助于我们更好地控制和管理 Bean 的行为。以下是 Bean 在 Spring 容器中的生命周期：
