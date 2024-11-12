@@ -122,8 +122,8 @@ Welcome to the walterfan wiki!
 * [Java tips](java-tips)
 * [JS tips](js-tips)
 * [UML tips](uml-tips)
-* [Sphinx tips](sphinx-tips)
 * [Flask Tips](flask-tips)
+* [Maven Tips](maven-tips)
 * [MySQL Tips](mysql-tips)
 * [Selenium Tips](selenium-tips)
 * [wsl tips](wsl-tips)
@@ -142,13 +142,14 @@ Welcome to the walterfan wiki!
 * [jenkins tips](jenkins-tips)
 * [network tips](network-tips)
 * [Go tips](go-tips)
-* [C++ tips](cpp-tips)
 * [ansible tips](ansible-tips)
 * [cross compile tips](cross-compile-tips)
 * [cerery tips](cerery-tips)
+* [Sphinx tips](sphinx-tips)
 
 # FAQ
 * [Bash FAQ](bash-faq)
+* [C++ FAQ](cpp-faq)
 * [Flask FAQ](flask-faq)
 * [Linux FAQ](linux-faq)
 * [Ubuntu FAQ](ubuntu-faq)
@@ -163,5 +164,5 @@ Welcome to the walterfan wiki!
 * [GStreamer FAQ](gstreamer-faq)
 * [DeepStream FAQ](deepstream-faq)
 * [nlohmann-json-faq](nlohmann-json-faq)
-* [C++ FAQ](cpp-faq)
+
 * [Python FAQ](python-faq)
