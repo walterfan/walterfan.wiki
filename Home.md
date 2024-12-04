@@ -146,6 +146,7 @@ Welcome to the walterfan wiki!
 * [cross compile tips](cross-compile-tips)
 * [cerery tips](cerery-tips)
 * [Sphinx tips](sphinx-tips)
+* [gradle tips](gradle-tips)
 
 # FAQ
 * [Bash FAQ](bash-faq)
