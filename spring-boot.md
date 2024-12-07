@@ -13,5 +13,9 @@
 * The [@EnableAsync](https://docs.spring.io/spring/docs/current/spring-framework-reference/html/scheduling.html#scheduling-annotation-support) annotation switches on Spring’s ability to run @Async methods in a background thread pool. This class also customizes the Executor by defining a new bean. Here, the method is named taskExecutor, since this is the [specific method name for which Spring searches](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/scheduling/annotation/EnableAsync.html). 
 
 ## Tutorials
-* [scheduling-task-executor](https://docs.spring.io/spring-framework/docs/current/spring-framework-reference/integration.html#scheduling-task-executor)
+
+* https://spring.io/guides/gs/spring-boot
 * https://spring.io/guides/gs/async-method
+
+## Reference
+* [scheduling-task-executor](https://docs.spring.io/spring-framework/docs/current/spring-framework-reference/integration.html#scheduling-task-executor)
