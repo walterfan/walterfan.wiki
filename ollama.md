@@ -70,3 +70,34 @@ curl http://localhost:11434/api/chat -d '{
   ]
 }'
 ```
+
+* structure output
+```
+curl -X POST http://localhost:11434/api/chat -H "Content-Type: application/json" -d '{
+  "model": "llama3.1",
+  "messages": [{"role": "user", "content": "Tell me about Spring Framework."}],
+  "stream": false,
+  "format": {
+    "type": "object",
+    "properties": {
+      "code_repo": {
+        "type": "string"
+      },
+      "reference": {
+        "type": "string"
+      },
+      "tutorial": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": [
+      "code_repo",
+      "reference",
+      "tutorial"
+    ]
+  }
+}'
+```
