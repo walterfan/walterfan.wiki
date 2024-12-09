@@ -42,6 +42,7 @@ Welcome to the walterfan wiki!
 * [Kibana](kibana)
 
 # [AI](AI)
+* [ollama](ollama)
 * [PyTorch](pytorch)
 * [tensorflow](tensorflow)
 * [DeepStream](deepstream):  [DeepStream FAQ](deepstream-faq), [DeepStream App](deepstream-app)
