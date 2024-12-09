@@ -13,6 +13,25 @@ docker load -i kicbase.v0.0.45.tar.gz
 ```
 
 ## how to set mirror and cache of docker hub
+```
+sudo mkdir -p /etc/docker
+sudo tee /etc/docker/daemon.json <<-'EOF'
+{
+    "registry-mirrors": [
+        "https://do.nark.eu.org",
+        "https://dc.j8.work",
+        "https://docker.m.daocloud.io",
+        "https://dockerproxy.com",
+        "https://docker.mirrors.ustc.edu.cn",
+        "https://docker.nju.edu.cn"
+    ]
+}
+EOF
+sudo systemctl daemon-reload
+sudo systemctl restart docker
+```
+
+or
 
 > Ubuntu 16.04+、Debian 8+、CentOS 7+
 ```sh
