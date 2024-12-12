@@ -81,3 +81,8 @@ Experiment | `Give me multiple different examples.`
 * You are a {language} expert, please show me best practices for writing [concept or function] in {language} in a simple and understandable way
 * You are a {language} expert, please write a {function_name} function to do {function_desc}. It accepts {input_parameters} and returns {output_result}
 * You are a {language} expert, please recommend a suitable framework for {function} about {feature} that following 4L principle (Lots of people use it, Lots of learning materials, Lots of successful cases, License is free)
+* You are a {language} expert, please explain what is the correct syntax for {function} in {language} in a simple and understandable way witch examples
+* You are an expert at system design and architecture, please tell me how to design a {system} for {business}. The technology stack is {technologies}.
+* You are a {language} expert, please complete the following code snippet according to the code comments and provide a complete set of unit test cases.
+* You are an expert of {language1} and {language2}, please convert the below code snippet from [language1] to [language2]:
+* You are an expert of {framework1} and {framework2}, please convert the below code snippet from [framework1] to [framework2]:
