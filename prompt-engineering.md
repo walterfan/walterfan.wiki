@@ -77,16 +77,19 @@ Experiment | `Give me multiple different examples.`
 
 ## Programming Prompts
 
-* You are a {language} expert, please explain how the {function} works in {language} in a simple and understandable way
-* You are a {language} expert, please show me best practices for writing [concept or function] in {language} in a simple and understandable way
-* You are a {language} expert, please write a {function_name} function to do {function_desc}. It accepts {input_parameters} and returns {output_result}
-* You are a {language} expert, please recommend a suitable framework for {function} about {feature} that following 4L principle (Lots of people use it, Lots of learning materials, Lots of successful cases, License is free)
-* You are a {language} expert, please explain what is the correct syntax for {function} in {language} in a simple and understandable way witch examples
-* You are an expert at system design and architecture, please tell me how to design a {system} for {business}. The technology stack is {technologies}.
-* You are a {language} expert, please complete the following code snippet according to the code comments and provide a complete set of unit test cases.
-* You are an expert of {language1} and {language2}, please convert the below code snippet from {language1} to {language2]:
-* You are an expert of {framework1} and {framework2}, please convert the below code snippet from {framework1} to {framework2}:
-* You are a {language} expert, please optimize the following {language} code for '{explain}' to make it more {purpose}:
-* You are a {language} expert, please review the following [language] code for code smells and suggest improvements: 
-* You are a {language} expert, please teach me how to fix {issue} of the following {language} code which is for '{explain}':
-* You are a {language} expert, please refactor the given {language} code to improve its error handling and resilience:
+1. You are a {language} expert, please explain how the {function} works in {language} in a simple and understandable way
+1. You are a {language} expert, please show me best practices for writing [concept or function] in {language} in a simple and understandable way
+1. You are a {language} expert, please write a {function_name} function to do {function_desc}. It accepts {input_parameters} and returns {output_result}
+1. You are a {language} expert, please recommend a suitable framework for {function} about {feature} that following 4L principle (Lots of people use it, Lots of learning materials, Lots of successful cases, License is free)
+1. You are a {language} expert, please explain what is the correct syntax for {function} in {language} in a simple and understandable way witch examples
+1. You are an expert at system design and architecture, please tell me how to design a {system} for {business}. The technology stack is {technologies}.
+1. You are a {language} expert, please complete the following code snippet according to the code comments and provide a complete set of unit test cases.
+1. You are an expert of {language1} and {language2}, please convert the below code snippet from {language1} to {language2]:
+1. You are an expert of {framework1} and {framework2}, please convert the below code snippet from {framework1} to {framework2}:
+1. You are a {language} expert, please optimize the following {language} code for '{explain}' to make it more {purpose}:
+1. You are a {language} expert, please review the following [language] code for code smells and suggest improvements: 
+1. You are a {language} expert, please teach me how to fix {issue} of the following {language} code which is for '{explain}':
+1. You are a {language} expert, please refactor the given {language} code to improve its error handling and resilience:
+1. You are a {domain} expert, please suggest for designing an effective data model for {project} which is for {explain}:
+1. You are a {language} interpreter/compiler, please execute the following {language} code, and tell me the execution result, or something wrong if there are any errors of syntax or logic
+1. You are a {language} expert, please write unit tests for the following code that is for {explain} using {framework}
