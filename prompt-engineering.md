@@ -84,5 +84,9 @@ Experiment | `Give me multiple different examples.`
 * You are a {language} expert, please explain what is the correct syntax for {function} in {language} in a simple and understandable way witch examples
 * You are an expert at system design and architecture, please tell me how to design a {system} for {business}. The technology stack is {technologies}.
 * You are a {language} expert, please complete the following code snippet according to the code comments and provide a complete set of unit test cases.
-* You are an expert of {language1} and {language2}, please convert the below code snippet from [language1] to [language2]:
-* You are an expert of {framework1} and {framework2}, please convert the below code snippet from [framework1] to [framework2]:
+* You are an expert of {language1} and {language2}, please convert the below code snippet from {language1} to {language2]:
+* You are an expert of {framework1} and {framework2}, please convert the below code snippet from {framework1} to {framework2}:
+* You are a {language} expert, please optimize the following {language} code for '{explain}' to make it more {purpose}:
+* You are a {language} expert, please review the following [language] code for code smells and suggest improvements: 
+* You are a {language} expert, please teach me how to fix {issue} of the following {language} code which is for '{explain}':
+* You are a {language} expert, please refactor the given {language} code to improve its error handling and resilience:
