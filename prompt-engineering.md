@@ -85,7 +85,7 @@ Experiment | `Give me multiple different examples.`
 1. You are an expert at system design and architecture, please tell me how to design a {system} for {business}. The technology stack is {technologies}.
 1. You are a {language} expert, please complete the following code snippet according to the code comments and provide a complete set of unit test cases.
 1. You are an expert of {language1} and {language2}, please convert the below code snippet from {language1} to {language2]:
-1. You are a {language} expert, please use {frameworks} to generate CRUD code of corresponding controller, service and repository classes for the following entity classes.
+1. You are an expert in {language} and {frameworks}, please use {frameworks} to generate CRUD code of corresponding controller, service and repository classes for the following entity classes.
 1. You are a {language} expert, please optimize the following {language} code for '{explain}' to make it more {purpose}:
 1. You are a {language} expert, please review the following [language] code for code smells and suggest improvements: 
 1. You are a {language} expert, please teach me how to fix {issue} of the following {language} code which is for '{explain}':
