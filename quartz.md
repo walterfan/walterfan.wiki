@@ -65,3 +65,6 @@ org.quartz.jobStore.class = org.quartz.simpl.RAMJobStore
   // Tell quartz to schedule the job using our trigger
   scheduler.scheduleJob(job, trigger);
 ```
+
+## Reference
+* Tutorial: https://www.quartz-scheduler.org/documentation/quartz-2.3.0/tutorials/tutorial-lesson-01.html
