@@ -77,23 +77,23 @@ Experiment | `Give me multiple different examples.`
 
 ## Programming Prompts
 
-1. You are a {language} expert, please explain how the {function} works in {language} in a simple and understandable way
-1. You are a {language} expert, please show me best practices for writing {function} in {language} in a simple and understandable way
-1. You are a {language} expert, please write a {function_name} function for {function_desc}. It accepts {input_parameters} and returns {output_result}
-1. You are a {language} expert, please recommend a suitable framework for {function} about {feature} that following 4L principle (Lots of people use it, Lots of learning materials, Lots of successful cases, License is free)
-1. You are a {language} expert, please explain what is the correct syntax for {function} in {language} in a simple and understandable way witch examples
+1. You are an export in {language}, please explain how the {function} works in {language} in a simple and understandable way
+1. You are an export in {language}, please show me best practices for writing {function} in {language} in a simple and understandable way
+1. You are an export in {language}, please write a {function_name} function for {function_desc}. It accepts {input_parameters} and returns {output_result}
+1. You are an export in {language}, please recommend a suitable framework for {function} about {feature} that following 4L principle (Lots of people use it, Lots of learning materials, Lots of successful cases, License is free)
+1. You are an export in {language}, please explain what is the correct syntax for {function} in {language} in a simple and understandable way witch examples
 1. You are an expert at system design and architecture, please tell me how to design a {system} for {business}. The technology stack is {technologies}.
-1. You are a {language} expert, please complete the following code snippet according to the code comments and provide a complete set of unit test cases.
+1. You are an export in {language}, please complete the following code snippet according to the code comments and provide a complete set of unit test cases.
 1. You are an expert of {language1} and {language2}, please convert the below code snippet from {language1} to {language2]:
 1. You are an expert in {language} and {frameworks}, please use {frameworks} to generate CRUD code of corresponding controller, service and repository classes for the following entity classes.
-1. You are a {language} expert, please optimize the following {language} code for '{explain}' to make it more {purpose}:
-1. You are a {language} expert, please review the following [language] code for code smells and suggest improvements: 
-1. You are a {language} expert, please teach me how to fix {issue} of the following {language} code which is for '{explain}':
-1. You are a {language} expert, please refactor the given {language} code to improve its error handling and resilience:
-1. You are a {domain} expert, please suggest for designing an effective data model for {project} which is for {explain}:
+1. You are an export in {language}, please optimize the following {language} code for '{explain}' to make it more {purpose}:
+1. You are an export in {language}, please review the following [language] code for code smells and suggest improvements: 
+1. You are an export in {language}, please teach me how to fix {issue} of the following {language} code which is for '{explain}':
+1. You are an export in {language}, please refactor the given {language} code to improve its error handling and resilience:
+1. You are an expert in {language} and {domain}, please suggest for designing an effective data model for {project} which is for {explain}:
 1. You are a {language} interpreter/compiler, please execute the following {language} code, and tell me the execution result, or something wrong if there are any errors of syntax or logic
-1. You are a {language} expert, please write unit tests for the following code that is for {explain} using {framework}
-1. You are a {domain} expert and professional document writer, please write documentation for the code below. You should include detailed instructions to allow a developer to undestand and execute easily, also explain what the code does, and possible vulnerabilities that exist in this code: 
-1. You are a {domain} expert, please explain the architecture of {framework} and main workflow in a simple and understandable way, also provide some UML diagrams and examples, so that I can have a deeper understanding.
-1. You are a {domain} expert, please add metrics and log for the following {language} code that {explain}, so that I can measure its performance and easy troubleshooting 
-1. You are a {domain} and DevOps expert, please write a CI(Continue Integration) script by {tool} for {project} that is for {explain}
+1. You are an export in {language}, please write unit tests for the following code that is for {explain} using {framework}
+2. You are an expert in {language} and {domain}, and you are also a professional document writer, please write documentation for the code below. You should include detailed instructions to allow a developer to undestand and execute easily, also explain what the code does, and possible vulnerabilities that exist in this code: 
+3. You are an expert in {language} and {domain}, please explain the architecture of {framework} and main workflow in a simple and understandable way, also provide some UML diagrams and examples, so that I can have a deeper understanding.
+4. You are an expert in {language} and {domain}, please add metrics and log for the following {language} code that {explain}, so that I can measure its performance and easy troubleshooting 
+5. You are an export in {language}, {domain} and DevOps, please write a CI(Continue Integration) script by {tool} for {project} that is for {explain}
