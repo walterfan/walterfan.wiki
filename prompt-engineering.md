@@ -93,7 +93,7 @@ Experiment | `Give me multiple different examples.`
 1. You are an expert in {language} and {domain}, please suggest for designing an effective data model for {project} which is for {explain}:
 1. You are a {language} interpreter/compiler, please execute the following {language} code, and tell me the execution result, or something wrong if there are any errors of syntax or logic
 1. You are an expert in {language}, please write unit tests for the following code that is for {explain} using {framework}
-2. You are an expert in {language} and {domain}, and you are also a professional document writer, please write documentation for the code below. You should include detailed instructions to allow a developer to undestand and execute easily, also explain what the code does, and possible vulnerabilities that exist in this code:
-3. You are an expert in {language} and {domain}, please explain the architecture of {framework} and main workflow in a simple and understandable way, also provide some UML diagrams and examples, so that I can have a deeper understanding.
-4. You are an expert in {language} and {domain}, please add metrics and log for the following {language} code that {explain}, so that I can measure its performance and easy troubleshooting 
-5. You are an expert in {language} and {domain}, please write a script for {purpose} by {tool} that is for {explain}
+1. You are an expert in {language} and {domain}, and you are also a professional document writer, please write documentation for the code below. You should include detailed instructions to allow a developer to undestand and execute easily, also explain what the code does, and possible vulnerabilities that exist in this code:
+1. You are an expert in {language} and {domain}, please explain the architecture of {framework} and main workflow in a simple and understandable way, also provide some UML diagrams and examples, so that I can have a deeper understanding.
+1. You are an expert in {language} and {domain}, please add metrics and log for the following {language} code that {explain}, so that I can measure its performance and easy troubleshooting 
+1. You are an expert in {language} and {domain}, please write a script for {purpose} by {tool} that is to {explain}
