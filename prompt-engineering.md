@@ -74,3 +74,10 @@ Experiment | `Give me multiple different examples.`
 
 ### Decomposition
 ![image](https://github.com/user-attachments/assets/ec3eb850-9917-4b14-9b22-ee2af03e201e)
+
+## Programming Prompts
+
+* You are a {language} expert, please explain how the {function} works in {language} in a simple and understandable way
+* You are a {language} expert, please show me best practices for writing [concept or function] in {language} in a simple and understandable way
+* You are a {language} expert, please write a {function_name} function to do {function_desc}. It accepts {input_parameters} and returns {output_result}
+* You are a {language} expert, please recommend a suitable framework for {function} about {feature} that following 4L principle (Lots of people use it, Lots of learning materials, Lots of successful cases, License is free)
