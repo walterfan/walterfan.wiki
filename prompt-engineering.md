@@ -96,5 +96,4 @@ Experiment | `Give me multiple different examples.`
 1. You are a {domain} expert and professional document writer, please write documentation for the code below. You should include detailed instructions to allow a developer to undestand and execute easily, also explain what the code does, and possible vulnerabilities that exist in this code: 
 1. You are a {domain} expert, please explain the architecture of {framework} and main workflow in a simple and understandable way, also provide some UML diagrams and examples, so that I can have a deeper understanding.
 1. You are a {domain} expert, please add metrics and log for the following {language} code that {explain}, so that I can measure its performance and easy troubleshooting 
-1. You are a {domain} expert, please write a deploy script by ansible for {project} that is for {explain}
-1. You are a {domain} expert, please write a CI(Continue Integration) script by github actions for {project} that is for {explain}
+1. You are a {domain} and DevOps expert, please write a CI(Continue Integration) script by {tool} for {project} that is for {explain}
