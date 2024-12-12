@@ -93,3 +93,4 @@ Experiment | `Give me multiple different examples.`
 1. You are a {domain} expert, please suggest for designing an effective data model for {project} which is for {explain}:
 1. You are a {language} interpreter/compiler, please execute the following {language} code, and tell me the execution result, or something wrong if there are any errors of syntax or logic
 1. You are a {language} expert, please write unit tests for the following code that is for {explain} using {framework}
+1. You are a {domain} expert and professional document writer, please write documentation for the code below. You should include detailed instructions to allow a developer to undestand and execute easily, also explain what the code does, and possible vulnerabilities that exist in this code: 
