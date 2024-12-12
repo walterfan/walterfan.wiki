@@ -1,5 +1,20 @@
 ## Overview
 
+The key interfaces of the Quartz API are:
+
+* Scheduler - the main API for interacting with the scheduler.
+* Job - an interface to be implemented by components that you wish to have executed by the scheduler.
+* JobDetail - used to define instances of Jobs.
+* Trigger - a component that defines the schedule upon which a given Job will be executed.
+* JobBuilder - used to define/build JobDetail instances, which define instances of Jobs.
+* TriggerBuilder - used to define/build Trigger instances.
+
+A Scheduler’s life-cycle is bounded by it’s creation, via a SchedulerFactory and a call to its shutdown() method. 
+Once created the Scheduler interface can be used add, remove, and list Jobs and Triggers, and perform other scheduling-related operations (such as pausing a trigger). 
+
+However, the Scheduler will not actually act on any triggers (execute jobs) until it has been started with the start() method.
+
+Quartz provides “builder” classes that define a Domain Specific Language (or DSL, also sometimes referred to as a “fluent interface”)
 
 ## Quick Start
 
