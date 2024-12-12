@@ -5,6 +5,47 @@
 
 refer to https://www.quartz-scheduler.org/documentation/quartz-2.3.0/quick-start.html
 
+* configuration
+
+```
+org.quartz.scheduler.instanceName = MyScheduler
+org.quartz.threadPool.threadCount = 3
+org.quartz.jobStore.class = org.quartz.simpl.RAMJobStore
+
+```
+
+* start scheduler
+
+```java
+
+ import org.quartz.Scheduler;
+  import org.quartz.SchedulerException;
+  import org.quartz.impl.StdSchedulerFactory;
+  import static org.quartz.JobBuilder.*;
+  import static org.quartz.TriggerBuilder.*;
+  import static org.quartz.SimpleScheduleBuilder.*;
+
+  public class QuartzTest {
+
+      public static void main(String[] args) {
+
+          try {
+              // Grab the Scheduler instance from the Factory
+              Scheduler scheduler = StdSchedulerFactory.getDefaultScheduler();
+
+              // and start it off
+              scheduler.start();
+
+              scheduler.shutdown();
+
+          } catch (SchedulerException se) {
+              se.printStackTrace();
+          }
+      }
+  }
+```
+
+* schedule job
 ```java
 
 // define the job and tie it to our HelloJob class
