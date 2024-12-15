@@ -36,11 +36,11 @@ mvn -pl integration clean verify  -Dtest=XxxTestClass#XxxTestCae
 
 mvn -P integration -pl integration clean test > test.log 2>&1
 
-}}}
+```
 
  * create a simple project
-{{{
+```
 mvn archetype:generate -DgroupId=com.github.walterfan -DartifactId=hello-cache -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
 
-}}}
+```
 
