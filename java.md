@@ -7,7 +7,7 @@
 ## Basic
 * [Java Basic](java-basic)
 * [AOP](aop)
-
+* [FunctionalInterface](FunctionalInterface)
 ## Framework
 * [spring](spring)
 * [spring boot](spring-boot)
