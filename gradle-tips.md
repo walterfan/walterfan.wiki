@@ -15,7 +15,7 @@ Gradle | Maven
 
 
 ## FAQ
-* gradle download slow
+### gradle download slow
 
 进入到自己工程目录下的wrapper文件夹。
 
