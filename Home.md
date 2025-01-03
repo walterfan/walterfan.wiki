@@ -1,6 +1,6 @@
-Welcome to the walterfan wiki!
+# walterfan knowledge base
 
-# Programming
+## Programming
 * [Algorithm](Algorithm)
 * [OOP](OOP)
 * [Architecture](Architecture)
@@ -21,18 +21,18 @@ Welcome to the walterfan wiki!
 * [Security](security)
 * [web](web): [vue](vue), [uni-app](uni-app)
 
-# Method
+## Method
 * [TDD](TDD)
 * [DDD](DDD)
 * [BDD](BDD)
 * [PSP](PSP)
 * [TSP](TSP)
 
-## [MDD](MDD)
+### [MDD](MDD)
 
 * [MDD FAQ](https://github.com/walterfan/mdd/wiki/mdd-faq)
 
-### MDD related tools
+#### MDD related tools
 * [Telegraf](telegraf)
 * [InfluxDB](influxdb)
 * [Grafana](grafana)
@@ -41,7 +41,7 @@ Welcome to the walterfan wiki!
 * [LogStash](logstash)
 * [Kibana](kibana)
 
-# [AI](AI)
+## [AI](AI)
 * [ollama](ollama)
 * [PyTorch](pytorch)
 * [tensorflow](tensorflow)
@@ -50,20 +50,24 @@ Welcome to the walterfan wiki!
 * [LangChain](langchain)
 * [Prompt Engineering](prompt-engineering)
 
-# Media
+## Media
 * [Video](video): [IVA](IVA)
 * [Audio](audio)
 * [ffmpeg](ffmpeg)
 * [opencv](opencv)
 * [gstreamer](gstreamer)
 
-# Documentation
-## Tutorial
+## Platform
+* [AWS](aws)
+* [K8S](k8s)
+
+## Documentation
+### Tutorial
 * [machine-learning-primer](machine-learning-primer)
 * [boost-asio-primer](boost-asio-primer)
 * [h264-primer](h264-primer)
 
-## protocols and RFC
+### protocols and RFC
 * [SDP](https://walterfan.github.io/webrtc_note/1.basic/webrtc_sdp.html)
 * [RTP](rtp)
 * [STUN](https://walterfan.github.io/webrtc_note/2.transport/stun.html)
@@ -73,7 +77,7 @@ Welcome to the walterfan wiki!
 * [RFC8843](RFC8843): Negotiating Media Multiplexing Using the Session Description Protocol (SDP)
 * [RFC8852](RFC8852): RTP Stream Identifier Source Description (SDES)
 
-# Libraries
+## Libraries
 
 * [boost](boost), [boost asio](boost-asio)
 * [kitty](kitty)
@@ -81,14 +85,14 @@ Welcome to the walterfan wiki!
 * [GLib](GLib)
 * [gst-python](gst-python)
 
-# Protocols
+## Protocols
 * [graphql](graphql)
 * [zmq](zmq)
 * [mqtt](mqtt)
 * [rtp](rtp)
 
 
-# Open source project
+## Open source project
 * [ffmpeg](ffmpeg)
 * [gstreamer](gstreamer)
 * [janus](janus)
@@ -96,7 +100,7 @@ Welcome to the walterfan wiki!
 * [ns3](ns3)
 * [srs](srs)
 
-# Cheatsheet
+## Cheatsheet
 * [sed cheat sheet](sed)
 * [awk cheat sheet](awk)
 * [tshark-cheatsheet](tshark-cheatsheet)
@@ -108,7 +112,7 @@ Welcome to the walterfan wiki!
 * [django cheat sheet](django-cheat-sheet)
 * [celery cheat sheet](celery-cheat-sheet)
 
-# Tips
+## Tips
 * [docker tips](docker-tips)
 * [git tips](git-tips)
 * [bash tips](bash-tips)
@@ -149,7 +153,7 @@ Welcome to the walterfan wiki!
 * [Sphinx tips](sphinx-tips)
 * [gradle tips](gradle-tips)
 
-# FAQ
+## FAQ
 * [Bash FAQ](bash-faq)
 * [C++ FAQ](cpp-faq)
 * [Flask FAQ](flask-faq)
