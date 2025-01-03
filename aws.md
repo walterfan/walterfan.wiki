@@ -41,7 +41,65 @@ AWS Well-Architected framework is based on six pillars:
 
    Prepare for an incident by having incident management and investigation policy and processes that align to your organizational requirements. Run incident response simulations and use tools with automation to increase your speed for detection, investigation, and recovery.
 
+### IAM domain objects
 
+![image](https://github.com/user-attachments/assets/674be071-50e4-43ed-89d7-4a9c13a7536c)
+```
+@startuml
+' Define User class
+class User {
+    + userId: String
+    + userName: String
+    + accessKeys: List<AccessKey>
+    + assignPolicy(policy: Policy): void
+    + attachGroup(group: Group): void
+}
+
+' Define Group class
+class Group {
+    + groupId: String
+    + groupName: String
+    + attachedPolicies: List<Policy>
+    + users: List<User>
+    + addUser(user: User): void
+    + removeUser(user: User): void
+}
+
+' Define Role class
+class Role {
+    + roleId: String
+    + roleName: String
+    + assumedPolicies: List<Policy>
+    + assumeRole(): void
+}
+
+' Define Policy class
+class Policy {
+    + policyId: String
+    + policyName: String
+    + policyDocument: String
+    + addStatement(statement: String): void
+    + removeStatement(statement: String): void
+}
+
+' Define AccessKey class
+class AccessKey {
+    + accessKeyId: String
+    + secretAccessKey: String
+    + status: String
+    + activate(): void
+    + deactivate(): void
+}
+
+' Relationships
+User --> Group : belongs to
+Group --> Policy : attaches
+User --> Policy : has
+Role --> Policy : assumes
+AccessKey --> User : belongs to
+@enduml
+
+```
 
 ## Glossary
 IAM: Identity and Access Management 
