@@ -45,3 +45,50 @@ AWS Well-Architected framework is based on six pillars:
 
 ## Glossary
 IAM: Identity and Access Management 
+
+## FAQ
+
+Here’s a quick overview of AWS IAM, SSM, and STS:
+
+### **What's AWS IAM (Identity and Access Management):**
+AWS IAM is a service that helps you securely manage access to AWS services and resources. It allows you to define who (users, groups, roles) can access AWS resources and what actions they can perform.
+
+- **Key Features:**
+  - Create and manage **users**, **groups**, and **roles**.
+  - Define fine-grained **permissions** using policies.
+  - Support for **multi-factor authentication (MFA)** for enhanced security.
+  - **Access Keys** for programmatic access.
+  - Temporary credentials via roles and federation.
+
+- **Use Case:**
+  Securely controlling access to AWS services (e.g., allowing developers access to EC2 instances but not to RDS databases).
+
+---
+
+### **What's AWS SSM (Systems Manager):**
+AWS SSM is a service for managing and automating operational tasks across AWS resources and on-premises systems. It provides tools for configuration, monitoring, and operational insights.
+
+- **Key Features:**
+  - **Session Manager**: Securely connect to EC2 instances without SSH keys.
+  - **Parameter Store**: Store and retrieve configuration data and secrets.
+  - **Run Command**: Execute scripts or commands on managed instances.
+  - **Patch Manager**: Automate OS patching.
+  - **Automation**: Define and run workflows to manage resources.
+
+- **Use Case:**
+  Managing the infrastructure at scale, such as updating software across multiple servers or securely managing environment variables.
+
+---
+
+### **What's AWS STS (Security Token Service):**
+AWS STS is a service that provides temporary, limited-privilege credentials for IAM users or federated users.
+
+- **Key Features:**
+  - Generate **temporary credentials** for users or applications.
+  - Supports **federated access** (e.g., enabling users from an external identity provider to access AWS resources).
+  - Temporary credentials have a **limited lifespan**, enhancing security.
+  - Used in cross-account access scenarios.
+
+- **Use Case:**
+  Allowing an application to assume a role in another AWS account for a short period or enabling users in a corporate directory to access AWS resources without creating IAM users.
+
