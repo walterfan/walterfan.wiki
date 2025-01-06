@@ -1,3 +1,23 @@
+## Create spring boot project by command line
+
+```bash
+curl https://start.spring.io/starter.zip \
+    -d dependencies=web,jpa,thymeleaf \
+    -d packageName=com.example.demo \
+    -d name=demo-app \
+    -d javaVersion=11 \
+    -d type=maven-project \
+    -d language=java \
+    -o demo-app.zip
+```
+
+or
+
+```bash
+brew install spring-boot-cli
+spring init --dependencies=web,jpa,thymeleaf --java-version=11 --build=maven demo-app
+```
+
 ## Effective Java
 
 ### Creating and Destroying Objects
