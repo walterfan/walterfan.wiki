@@ -2,13 +2,16 @@
 
 ```bash
 curl https://start.spring.io/starter.zip \
-    -d dependencies=web,jpa,thymeleaf \
-    -d packageName=com.example.demo \
+    -d dependencies=web,mybatis,security,h2,thymeleaf \
+    -d packageName=com.fanyamin.promptmgr \
     -d name=demo-app \
-    -d javaVersion=11 \
+    -d javaVersion=17 \
     -d type=maven-project \
     -d language=java \
-    -o demo-app.zip
+    -o prompt-manager.zip
+
+unzip prompt-manager.zip -d prompt-manager
+mvn spring-boot:run
 ```
 
 or
