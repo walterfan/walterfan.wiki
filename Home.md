@@ -84,7 +84,7 @@
 * [afl-fuzz](afl-fuzz)
 * [GLib](GLib)
 * [gst-python](gst-python)
-* [openssl]
+* [openssl](openssl)
 
 ## Protocols
 * [graphql](graphql)
