@@ -42,9 +42,9 @@
 * [Kibana](kibana)
 
 ## [AI](AI)
-* [ollama](ollama)
+* [Ollama](ollama)
 * [PyTorch](pytorch)
-* [tensorflow](tensorflow)
+* [Tensorflow](tensorflow)
 * [DeepStream](deepstream):  [DeepStream FAQ](deepstream-faq), [DeepStream App](deepstream-app)
 * [TensorRT](tensorrt)
 * [LangChain](langchain)
