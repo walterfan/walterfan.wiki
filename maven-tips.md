@@ -49,3 +49,17 @@ The JAR file will be created in the target directory, and you can run it with:
 java -jar target/bloomfilter-demo-0.0.1-SNAPSHOT.jar
 ```
 
+* run one class
+
+```
+mvn exec:java -Dexec.mainClass=com.example.MyMainClass
+```
+
+* run test case
+
+```
+mvn test -Dtest=CalculatorTest
+mvn test -Dtest=MyTestClass#myTestMethod
+mvn test -Dtest=TestClass1,TestClass2
+mvn test -Dtest=MyTestClass#testMethod1+testMethod2
+```
