@@ -79,3 +79,55 @@ su -s ${USER}
 # Verify that you can run docker commands without sudo.
 docker run hello-world
 ```
+
+## how to use docker command without sudo
+
+If your Docker commands can only be executed with `sudo`, it means your user is not part of the `docker` group. To allow your current user to run Docker without `sudo`, follow these steps:
+
+### 🔹 **1. Add Your User to the `docker` Group**
+Run the following command to add your user to the `docker` group:
+
+```sh
+sudo usermod -aG docker $USER
+```
+
+Replace `$USER` with your actual username if needed.
+
+### 🔹 **2. Apply Group Changes**
+Log out and log back in to apply the changes:
+
+```sh
+newgrp docker
+```
+
+Alternatively, restart your machine to ensure the changes take effect.
+
+### 🔹 **3. Verify If It Works**
+Run the following command **without** `sudo`:
+
+```sh
+docker ps
+```
+
+If it works, you’re all set! 🚀
+
+### 🔹 **4. If It Still Doesn't Work**
+Try restarting the Docker service:
+
+```sh
+sudo systemctl restart docker
+```
+
+If you are using an older Linux distribution without `systemctl`, try:
+
+```sh
+sudo service docker restart
+```
+
+After this, test `docker ps` again.
+
+---
+
+### **📌 Why Does This Happen?**
+By default, Docker requires root privileges. The `docker` group allows non-root users to manage Docker without using `sudo`. However, adding a user to the group doesn’t take effect immediately, which is why you need to log out or restart.
+
