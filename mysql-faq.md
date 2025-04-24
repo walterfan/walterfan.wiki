@@ -74,3 +74,103 @@ InnoDB不仅会锁定id在10到20之间的行，还会在id小于10和大于20�
 
 事务隔离确保了事务的独立性和一致性，但是在不同的隔离级别下，事务可以看到其他事务的不同程度更改。幻读是由于在范围查询中，其他事务插入了新的行导致的。间隙锁是InnoDB用来防止幻读的一种机制，它通过锁定记录之间的间隙来阻止其他事务在这些间隙中插入新的行。在REPEATABLE READ隔离级别下，InnoDB使用间隙锁来防止幻读，但是在某些情况下，比如使用某些类型的索引扫描或在没有正确使用间隙锁的情况下，幻读仍然可能发生。
 
+## What's inner join and outer join(left join and right join)
+
+**`employees`**  
+| id | name     | dept_id |
+|----|----------|---------|
+| 1  | Alice    | 10      |
+| 2  | Bob      | 20      |
+| 3  | Charlie  | NULL    |
+| 4  | David    | 30      |
+
+**`departments`**  
+| id | dept_name   |
+|----|-------------|
+| 10 | HR          |
+| 20 | Engineering |
+| 40 | Marketing   |
+
+---
+
+### 1. **INNER JOIN**
+Returns only the rows that have **matching values** in both tables.
+
+```sql
+SELECT e.name, d.dept_name
+FROM employees e
+INNER JOIN departments d ON e.dept_id = d.id;
+```
+
+**Result:**
+| name  | dept_name   |
+|-------|-------------|
+| Alice | HR          |
+| Bob   | Engineering |
+
+✅ Only `Alice` and `Bob` have a department that matches.
+
+---
+
+### 2. **LEFT JOIN (LEFT OUTER JOIN)**
+Returns **all rows from the left table** (employees), and matched rows from the right table (departments). If no match, shows NULLs.
+
+```sql
+SELECT e.name, d.dept_name
+FROM employees e
+LEFT JOIN departments d ON e.dept_id = d.id;
+```
+
+**Result:**
+| name    | dept_name   |
+|---------|-------------|
+| Alice   | HR          |
+| Bob     | Engineering |
+| Charlie | NULL        |
+| David   | NULL        |
+
+✅ All employees are shown. Missing departments show as `NULL`.
+
+---
+
+### 3. **RIGHT JOIN (RIGHT OUTER JOIN)**
+Returns **all rows from the right table** (departments), and matched rows from the left table (employees).
+
+```sql
+SELECT e.name, d.dept_name
+FROM employees e
+RIGHT JOIN departments d ON e.dept_id = d.id;
+```
+
+**Result:**
+| name  | dept_name   |
+|-------|-------------|
+| Alice | HR          |
+| Bob   | Engineering |
+| NULL  | Marketing   |
+
+✅ All departments are shown, even if no employee is in that department.
+
+---
+
+### 4. **FULL OUTER JOIN**
+Returns **all rows when there is a match in one of the tables**. Rows without a match show `NULL` on the other side.
+
+✅ Not supported in all databases (like MySQL), but works in PostgreSQL, SQL Server, etc.
+
+```sql
+SELECT e.name, d.dept_name
+FROM employees e
+FULL OUTER JOIN departments d ON e.dept_id = d.id;
+```
+
+**Result:**
+| name    | dept_name   |
+|---------|-------------|
+| Alice   | HR          |
+| Bob     | Engineering |
+| Charlie | NULL        |
+| David   | NULL        |
+| NULL    | Marketing   |
+
+
