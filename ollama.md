@@ -49,6 +49,11 @@ open-webui serve
 
 ```
 
+### ollama commands
+* 显示模型: ollama list
+* 下载模型: ollama pull nomic-embed-text
+
+
 ### ollama api
 
 refer https://github.com/jmorganca/ollama/blob/main/docs/api.md
