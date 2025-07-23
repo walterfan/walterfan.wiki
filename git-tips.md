@@ -112,6 +112,12 @@ save this editing, then go to another editing, update the commit message and sav
 git filter-branch --tree-filter 'rm -f large_file' HEAD
 ```
 
+* 修改上次 commit message
+
+```
+git commit --amend -m "update test ***ignore***"
+```
+
 ## 6. 比较区别
 
 1) 比较工作区和暂存区 git diff
