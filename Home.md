@@ -177,5 +177,5 @@
 * [Mybatis FAQ](mybatis-faq)
 
 ## Glossaries
-* [Digital Signature](digital-signature)
-* [CSR](csr)
+* [MCP](mcp), [A2A](a2a)
+* [Digital Signature](digital-signature),  [CSR](csr)
