@@ -384,6 +384,7 @@ ntpdate 10.224.13.1
 ## how to add user
 
 ```
+useradd -m walter
 adduser walter
 # if centos , replace sudo with root
 usermod -aG sudo walter
