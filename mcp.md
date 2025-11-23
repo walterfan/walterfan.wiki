@@ -30,3 +30,20 @@ server-->client: optional logs on stderr
 end
 client->server: close stdin, terminate subprocess
 ```
+
+### HTTP with SSE
+
+* http sse
+
+<img width="243" height="324" alt="image" src="https://github.com/user-attachments/assets/7d92cbce-6afa-42a3-93c2-e09cd0c041d2" />
+
+
+```
+client->server: open sse connection
+server-->client: endpoint event
+loop message exchange
+  client->server: http post message
+  server-->client: sse message events
+end
+client->server: close sse connection
+```
