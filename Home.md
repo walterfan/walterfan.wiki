@@ -49,6 +49,7 @@
 * [TensorRT](tensorrt)
 * [LangChain](langchain)
 * [Prompt Engineering](prompt-engineering)
+* [MCP](mcp)
 
 ## Media
 * [Video](video): [IVA](IVA)
