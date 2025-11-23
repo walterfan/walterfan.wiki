@@ -7,3 +7,26 @@
 The protocol currently defines two standard transport mechanisms for client-server communication:
   - [stdio](https://modelcontextprotocol.io/specification/2025-06-18/basic/transports#stdio), communication over standard in and standard out
   - [Streamable HTTP](https://modelcontextprotocol.io/specification/2025-06-18/basic/transports#streamable-http)
+
+### stdio
+
+In the stdio transport:
+* The client launches the MCP server as a subprocess.
+* The server reads JSON-RPC messages from its standard input (stdin) and sends messages to its standard output (stdout).
+* Messages are individual JSON-RPC requests, notifications, or responses.
+* Messages are delimited by newlines, and MUST NOT contain embedded newlines.
+* The server MAY write UTF-8 strings to its standard error (stderr) for logging purposes. Clients MAY capture, forward, or ignore this logging.
+* The server MUST NOT write anything to its stdout that is not a valid MCP message.
+* The client MUST NOT write anything to the server’s stdin that is not a valid MCP message.
+
+<img width="316" height="324" alt="image" src="https://github.com/user-attachments/assets/50fe22bd-2be5-42a2-a08f-830a1b2a9e5d" />
+
+```
+client->server: launch subprocess
+loop message exchange
+client->server: write to stdin
+server-->client: write to stdout
+server-->client: optional logs on stderr
+end
+client->server: close stdin, terminate subprocess
+```
