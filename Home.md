@@ -50,6 +50,7 @@
 * [LangChain](langchain)
 * [Prompt Engineering](prompt-engineering)
 * [MCP](mcp)
+* [VibeCoding](vibe-coding)
 
 ## Media
 * [Video](video): [IVA](IVA)
