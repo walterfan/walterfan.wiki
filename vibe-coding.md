@@ -1,6 +1,8 @@
 # Vibe Coding
 工具会变，思维不变。无论用什么编辑器、什么 AI，写好代码的核心原则——清晰的逻辑、优雅的设计、健壮的测试——这些永远不会过时。
 
+* How to ask a good question
+
 ## Tips
 ### 1.  让 AI 更懂你的想法：文档驱动开发
 - Write your design document, comments first, then ask Cursor to finish the rest of the work
