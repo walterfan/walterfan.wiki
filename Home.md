@@ -180,4 +180,5 @@
 
 ## Glossaries
 * [MCP](mcp), [A2A](a2a)
-* [Digital Signature](digital-signature),  [CSR](csr)
+* [Digital Signature](digital-signature),  [CSR](csr), [EKU](eku)
+* [SOP](sop)
